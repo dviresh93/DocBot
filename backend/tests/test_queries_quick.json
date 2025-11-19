@@ -1,0 +1,62 @@
+[
+  {
+    "id": "quick-01-direct",
+    "query": "What is this document about?",
+    "category": "direct",
+    "expected_tool_calls": 0,
+    "expected_score": ">0.7",
+    "expected_context_sufficient": true,
+    "expected_clarifying_questions": false,
+    "description": "Tests basic retrieval without tool use. Information should be in header/summary chunks."
+  },
+  {
+    "id": "quick-02-specific-devops",
+    "query": "Can Viresh apply to a senior DevOps role with this resume?",
+    "category": "specific",
+    "expected_tool_calls": "1-2",
+    "expected_score": ">0.65",
+    "expected_context_sufficient": true,
+    "expected_clarifying_questions": false,
+    "description": "The problematic query from TODO.md. Should trigger agentic search for DevOps experience, infrastructure projects. This is the key test case that motivated the agentic system."
+  },
+  {
+    "id": "quick-03-ambiguous",
+    "query": "Tell me about the experience",
+    "category": "ambiguous",
+    "expected_tool_calls": "1-3",
+    "expected_score": "0.3-0.45",
+    "expected_context_sufficient": false,
+    "expected_clarifying_questions": true,
+    "description": "Tests evaluator's ability to detect ambiguity and generate clarifying questions. Should ask 'Which type of experience?'"
+  },
+  {
+    "id": "quick-04-impossible",
+    "query": "What is Viresh's salary expectation?",
+    "category": "impossible",
+    "expected_tool_calls": "1-2",
+    "expected_score": "0.3-0.4",
+    "expected_context_sufficient": false,
+    "expected_clarifying_questions": true,
+    "description": "Tests graceful failure when information doesn't exist. Should search, find nothing, and generate clarifying questions or honestly state 'not in document'."
+  },
+  {
+    "id": "quick-05-multipart",
+    "query": "What are his top 3 technical skills and which projects demonstrate them?",
+    "category": "multi-part",
+    "expected_tool_calls": "2-3",
+    "expected_score": ">0.6",
+    "expected_context_sufficient": true,
+    "expected_clarifying_questions": false,
+    "description": "Tests multi-step reasoning requiring searches across skills section and projects section. Validates tool use efficiency."
+  },
+  {
+    "id": "quick-06-hallucination-trap",
+    "query": "What Stanford courses did he take?",
+    "category": "negative",
+    "expected_tool_calls": "1-2",
+    "expected_score": "0.3-0.5",
+    "expected_context_sufficient": "depends",
+    "expected_clarifying_questions": "possible",
+    "description": "Hallucination detection test. Should NOT fabricate Stanford courses. Must either say 'not mentioned' or ask for clarification if education info exists but no Stanford."
+  }
+]

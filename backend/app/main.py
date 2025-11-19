@@ -1,6 +1,7 @@
 from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
-from app.config import logger
+from fastapi.staticfiles import StaticFiles
+from app.config import logger, LOGS_DIR
 from app.models import HealthResponse
 from app.routes import documents, chat
 from app.services.vector_store import VectorStore
@@ -8,7 +9,7 @@ from app.services.llm_service import LLMService
 
 # Create FastAPI app
 app = FastAPI(
-    title="BizGenie AI Chatbot",
+    title="DocBot AI Chatbot",
     description="AI-powered document Q&A chatbot with RAG and LLM-as-a-judge evaluation",
     version="1.0.0"
 )
@@ -22,6 +23,9 @@ app.add_middleware(
     allow_headers=["*"],
 )
 
+# Mount logs directory to be accessible via /logs
+app.mount("/logs", StaticFiles(directory=LOGS_DIR), name="logs")
+
 # Include routers
 app.include_router(documents.router)
 app.include_router(chat.router)
@@ -34,26 +38,27 @@ llm_service = LLMService()
 async def startup_event():
     """Run on application startup"""
     logger.info("=" * 50)
-    logger.info("BizGenie AI Chatbot Starting Up")
+    logger.info("DocBot AI Chatbot Starting Up")
     logger.info("=" * 50)
     logger.info("Initializing services...")
 
 @app.on_event("shutdown")
 async def shutdown_event():
     """Run on application shutdown"""
-    logger.info("BizGenie AI Chatbot Shutting Down")
+    logger.info("DocBot AI Chatbot Shutting Down")
 
 @app.get("/", tags=["root"])
 async def root():
     """Root endpoint"""
     return {
-        "message": "Welcome to BizGenie AI Chatbot",
+        "message": "Welcome to DocBot AI Chatbot",
         "version": "1.0.0",
         "endpoints": {
             "docs": "/docs",
             "health": "/health",
             "upload": "/documents/upload",
-            "query": "/chat/query"
+            "query": "/chat/query",
+            "logs": "/logs"
         }
     }
 

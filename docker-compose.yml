@@ -5,7 +5,7 @@ services:
     build:
       context: ./backend
       dockerfile: Dockerfile
-    container_name: bizgenie-backend
+    container_name: docbot-backend
     ports:
       - "8000:8000"
     environment:
@@ -31,7 +31,7 @@ services:
     build:
       context: ./frontend
       dockerfile: Dockerfile
-    container_name: bizgenie-frontend
+    container_name: docbot-frontend
     ports:
       - "5173:80"
     environment:
@@ -47,4 +47,4 @@ volumes:
 
 networks:
   default:
-    name: bizgenie-network
+    name: docbot-network

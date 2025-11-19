@@ -7,6 +7,7 @@ from app.models import ChatRequest, ChatResponse, RetrievedChunk
 from app.services.vector_store import VectorStore
 from app.services.llm_service import LLMService
 from app.services.evaluator import LLMEvaluator
+from app.services.conversation_logger import conversation_logger
 
 router = APIRouter(prefix="/chat", tags=["chat"])
 
@@ -43,6 +44,14 @@ async def query_document(request: ChatRequest):
                 f"preview={chunk['content'][:100]}..."
             )
 
+        # Log retrieval to conversation log
+        conversation_logger.log_retrieval(
+            request_id=request_id,
+            query=request.query,
+            chunks=retrieved_chunks,
+            retrieval_type="initial"
+        )
+
         # Initialize tracking variables
         best_answer = None
         best_evaluation = None
@@ -59,17 +68,32 @@ async def query_document(request: ChatRequest):
             ]
             logger.info(f"[{request_id}] Using {len(conversation_history)} messages from conversation history")
 
-        # Step 2: Iterative answer generation with refinement
+        # Step 2: Agentic answer generation with iterative refinement
         for attempt in range(1, MAX_RETRIES + 1):
             attempts = attempt
             logger.info(f"[{request_id}] Step 2.{attempt}: Generating answer (attempt {attempt}/{MAX_RETRIES})")
 
             # Generate or regenerate answer
             if attempt == 1:
-                answer = llm_service.generate_answer(
-                    request.query, retrieved_chunks, conversation_history
+                # Use agentic retrieval for initial generation
+                answer, all_chunks_used, tool_use_log = llm_service.generate_answer_with_agentic_retrieval(
+                    query=request.query,
+                    initial_chunks=retrieved_chunks,
+                    vector_store=vector_store,
+                    conversation_history=conversation_history,
+                    request_id=request_id
                 )
-                logger.info(f"[{request_id}] Initial answer generated: {len(answer)} characters")
+                logger.info(
+                    f"[{request_id}] Agentic answer generated: {len(answer)} characters, "
+                    f"{len(all_chunks_used)} total chunks used, {len(tool_use_log)} tool calls"
+                )
+
+                # Log tool use if any
+                if tool_use_log:
+                    conversation_logger.log_tool_use(request_id=request_id, tool_use_log=tool_use_log)
+
+                # Update retrieved_chunks to include all chunks used
+                retrieved_chunks = all_chunks_used
             else:
                 # Add delay before retry to avoid API rate limits
                 logger.info(f"[{request_id}] Waiting {RETRY_DELAY}s before retry attempt {attempt}...")
@@ -80,13 +104,25 @@ async def query_document(request: ChatRequest):
                 logger.info(f"[{request_id}] Regenerating based on feedback from attempt {attempt-1}")
 
                 try:
-                    answer = llm_service.regenerate_answer(
+                    answer, regen_metadata = llm_service.regenerate_answer(
                         query=request.query,
                         previous_answer=best_answer,
                         retrieved_chunks=retrieved_chunks,
-                        evaluation_feedback=feedback
+                        evaluation_feedback=feedback,
+                        return_metadata=True
                     )
                     logger.info(f"[{request_id}] Regenerated answer: {len(answer)} characters")
+
+                    # Log regeneration to conversation log
+                    conversation_logger.log_regeneration(
+                        request_id=request_id,
+                        query=request.query,
+                        previous_answer=best_answer,
+                        feedback=feedback,
+                        new_answer=answer,
+                        tokens=regen_metadata["tokens"],
+                        duration_ms=regen_metadata["duration_ms"]
+                    )
                 except OverloadedError as e:
                     logger.warning(
                         f"[{request_id}] API overloaded on attempt {attempt}, "
@@ -98,14 +134,30 @@ async def query_document(request: ChatRequest):
             # Step 3: Evaluate the answer
             logger.info(f"[{request_id}] Step 3.{attempt}: Evaluating answer quality")
             try:
-                evaluation = evaluator.evaluate_answer(
+                evaluation, eval_metadata = evaluator.evaluate_answer(
                     query=request.query,
                     answer=answer,
-                    retrieved_chunks=retrieved_chunks
+                    retrieved_chunks=retrieved_chunks,
+                    return_metadata=True
                 )
                 logger.info(
                     f"[{request_id}] Attempt {attempt} - Score: {evaluation.score:.2f}, "
                     f"Passed: {evaluation.passed}, Reasoning: {evaluation.reasoning[:100]}..."
+                )
+
+                # Log evaluation to conversation log
+                conversation_logger.log_evaluation(
+                    request_id=request_id,
+                    query=request.query,
+                    answer=answer,
+                    score=evaluation.score,
+                    reasoning=evaluation.reasoning,
+                    passed=evaluation.passed,
+                    suggestions=evaluation.suggestions,
+                    context_sufficient=evaluation.context_sufficient,
+                    clarifying_questions=evaluation.clarifying_questions,
+                    tokens=eval_metadata["tokens"],
+                    duration_ms=eval_metadata["duration_ms"]
                 )
             except OverloadedError as e:
                 logger.warning(
@@ -153,7 +205,18 @@ async def query_document(request: ChatRequest):
             for chunk in retrieved_chunks
         ]
 
-        # Build response with retry metadata
+        # Log final response summary
+        conversation_logger.log_final_response(
+            request_id=request_id,
+            attempts=attempts,
+            improved=improved,
+            final_score=best_score,
+            context_sufficient=best_evaluation.context_sufficient,
+            total_chunks_used=len(retrieved_chunks),
+            tool_calls_made=len(tool_use_log) if 'tool_use_log' in locals() else 0
+        )
+
+        # Build response with retry metadata and clarifying questions
         response = ChatResponse(
             answer=best_answer,
             retrieved_chunks=formatted_chunks,
@@ -161,12 +224,14 @@ async def query_document(request: ChatRequest):
             conversation_id=conversation_id,
             request_id=request_id,
             attempts=attempts,
-            improved=improved
+            improved=improved,
+            clarifying_questions=best_evaluation.clarifying_questions if not best_evaluation.context_sufficient else None
         )
 
         logger.info(
             f"[{request_id}] Query processed successfully - "
-            f"Attempts: {attempts}, Final Score: {best_score:.2f}, Improved: {improved}"
+            f"Attempts: {attempts}, Final Score: {best_score:.2f}, Improved: {improved}, "
+            f"Context Sufficient: {best_evaluation.context_sufficient}"
         )
         return response
 

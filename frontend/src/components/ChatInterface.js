@@ -55,6 +55,7 @@ function ChatInterface({ apiUrl, documentId }) {
         timestamp: response.data.timestamp,
         attempts: response.data.attempts,
         improved: response.data.improved,
+        clarifyingQuestions: response.data.clarifying_questions,
       };
 
       setMessages((prev) => [...prev, assistantMessage]);
@@ -95,7 +96,7 @@ function ChatInterface({ apiUrl, documentId }) {
         {messages.map((message, index) => (
           <div key={index} className={`message ${message.type}`}>
             <div className="message-label">
-              {message.type === 'user' ? 'You' : 'BizGenie AI'}
+              {message.type === 'user' ? 'You' : 'DocBot AI'}
             </div>
             <div className="message-content">
               <ReactMarkdown
@@ -105,6 +106,36 @@ function ChatInterface({ apiUrl, documentId }) {
                 {message.content}
               </ReactMarkdown>
             </div>
+
+            {message.clarifyingQuestions && message.clarifyingQuestions.length > 0 && (
+              <div
+                style={{
+                  marginTop: '1rem',
+                  padding: '1rem',
+                  backgroundColor: '#fff3cd',
+                  border: '2px solid #ffc107',
+                  borderRadius: '8px',
+                }}
+              >
+                <div
+                  style={{
+                    fontWeight: 'bold',
+                    color: '#856404',
+                    marginBottom: '0.5rem',
+                    fontSize: '0.95rem',
+                  }}
+                >
+                  💡 To help you better, could you clarify:
+                </div>
+                <ul style={{ margin: '0.5rem 0 0 1.5rem', color: '#856404' }}>
+                  {message.clarifyingQuestions.map((question, i) => (
+                    <li key={i} style={{ marginBottom: '0.25rem' }}>
+                      {question}
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            )}
 
             {message.evaluation && (
               <div style={{ marginTop: '1rem' }}>

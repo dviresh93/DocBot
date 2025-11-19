@@ -374,30 +374,20 @@
   padding: 1rem;
 }
 
-/* Responsive Design */
-@media (max-width: 768px) {
-  .App-header h1 {
-    font-size: 1.8rem;
-  }
+.reports {
+  margin-bottom: 1rem;
+}
 
-  .App-header p {
-    font-size: 1rem;
-  }
+.reports h3 {
+  margin-bottom: 0.5rem;
+}
 
-  .document-upload,
-  .chat-interface {
-    padding: 1.5rem;
-  }
+.reports a {
+  margin-right: 1rem;
+  color: #667eea;
+  text-decoration: none;
+}
 
-  .chat-messages {
-    height: 300px;
-  }
-
-  .chat-input-area {
-    flex-direction: column;
-  }
-
-  .send-button {
-    width: 100%;
-  }
+.reports a:hover {
+  text-decoration: underline;
 }

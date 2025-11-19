@@ -25,6 +25,7 @@ TOP_K_RESULTS = int(os.getenv("TOP_K_RESULTS", "5"))
 # Answer Generation Configuration
 MAX_RETRIES = int(os.getenv("MAX_RETRIES", "2"))
 RETRY_DELAY = float(os.getenv("RETRY_DELAY", "3.0"))  # Seconds to wait between retry attempts
+MAX_TOOL_ITERATIONS = int(os.getenv("MAX_TOOL_ITERATIONS", "3"))  # Max retrieval rounds for agentic RAG
 
 # Logging Configuration
 LOG_LEVEL = os.getenv("LOG_LEVEL", "INFO")
@@ -41,5 +42,5 @@ logging.basicConfig(
 )
 
 # Create logger
-logger = logging.getLogger("bizgenie")
+logger = logging.getLogger("docbot")
 logger.info("Configuration loaded successfully")

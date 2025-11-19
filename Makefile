@@ -1,7 +1,7 @@
 .PHONY: help build up down logs clean install
 
 help:
-	@echo "BizGenie AI Chatbot - Available Commands"
+	@echo "DocBot AI Chatbot - Available Commands"
 	@echo "========================================"
 	@echo "make build    - Build Docker containers"
 	@echo "make up       - Start the application"

@@ -17,8 +17,9 @@ class LLMEvaluator:
         self,
         query: str,
         answer: str,
-        retrieved_chunks: List[Dict[str, Any]]
-    ) -> EvaluationResult:
+        retrieved_chunks: List[Dict[str, Any]],
+        return_metadata: bool = False
+    ):
         """
         Evaluate if the answer adequately addresses the user's query
         Returns evaluation score, reasoning, and suggestions
@@ -62,7 +63,17 @@ class LLMEvaluator:
             if result.suggestions:
                 logger.debug(f"Suggestions: {', '.join(result.suggestions)}")
 
-            return result
+            if return_metadata:
+                metadata = {
+                    "tokens": {
+                        "input": message.usage.input_tokens,
+                        "output": message.usage.output_tokens
+                    },
+                    "duration_ms": evaluation_time * 1000
+                }
+                return result, metadata
+            else:
+                return result
 
         except Exception as e:
             logger.error(f"Error during evaluation: {str(e)}")
@@ -71,7 +82,9 @@ class LLMEvaluator:
                 score=0.5,
                 reasoning=f"Evaluation failed: {str(e)}",
                 passed=False,
-                suggestions=["Unable to evaluate - system error occurred"]
+                suggestions=["Unable to evaluate - system error occurred"],
+                context_sufficient=True,
+                clarifying_questions=None
             )
 
     def _build_context(self, chunks: List[Dict[str, Any]]) -> str:
@@ -129,6 +142,24 @@ EVALUATION GUIDELINES:
 - Don't penalize answers for poor retrieval; evaluate how well they work with what they have
 - Focus on: Did the assistant provide a helpful, honest, accurate response to the user?
 
+**CRITICAL - Context Sufficiency Check**:
+If the answer explicitly states it CANNOT answer the question due to insufficient/incomplete retrieved context:
+1. Set "context_sufficient" to false
+2. Score should be LOW (0.3-0.4) - This represents a SYSTEM FAILURE where the user's need was not met
+3. Generate 1-2 specific, actionable "clarifying_questions" that would help reformulate the search query
+
+NOTE: The system uses agentic retrieval - it can search multiple times for information. If the answer STILL says it lacks information after searching, this is a FAILURE that needs clarification from the user.
+
+Example clarifying questions (be specific to the query):
+- "Which specific aspect of [topic] are you most interested in?"
+- "Are you looking for information about [option A] or [option B]?"
+- "What time period/version/role are you asking about?"
+- "Could you clarify what you mean by [ambiguous term]?"
+
+IMPORTANT: Clarifying questions should help narrow down the search, not be generic. They should guide the user to provide context that would help retrieve the RIGHT information.
+
+If the answer DOES provide substantive information (even if partial), set "context_sufficient" to true and score based on answer quality.
+
 Provide your evaluation in the following JSON format:
 {{
   "score": <float between 0.0 and 1.0>,
@@ -137,7 +168,12 @@ Provide your evaluation in the following JSON format:
   "suggestions": [
     "<specific suggestion for improving the ANSWER>",
     "<another specific suggestion>"
-  ]
+  ],
+  "context_sufficient": <true if answer provided substantive information, false if it stated insufficient context>,
+  "clarifying_questions": [
+    "<specific question to help user narrow down the search>",
+    "<another specific clarifying question>"
+  ] OR null if context_sufficient is true
 }}
 
 Return ONLY the JSON object, no additional text."""
@@ -161,7 +197,9 @@ Return ONLY the JSON object, no additional text."""
                 score=float(evaluation_data.get("score", 0.5)),
                 reasoning=evaluation_data.get("reasoning", "No reasoning provided"),
                 passed=bool(evaluation_data.get("passed", False)),
-                suggestions=evaluation_data.get("suggestions", [])
+                suggestions=evaluation_data.get("suggestions", []),
+                context_sufficient=bool(evaluation_data.get("context_sufficient", True)),
+                clarifying_questions=evaluation_data.get("clarifying_questions")
             )
 
         except json.JSONDecodeError as e:
@@ -193,5 +231,7 @@ Return ONLY the JSON object, no additional text."""
             score=score,
             reasoning=text[:500],  # Use first 500 chars as reasoning
             passed=score >= 0.7,
-            suggestions=["Please review the answer manually"]
+            suggestions=["Please review the answer manually"],
+            context_sufficient=True,  # Default to true in fallback
+            clarifying_questions=None
         )

@@ -1,0 +1,502 @@
+[
+  {
+    "id": "cat1-01",
+    "query": "What is this document about?",
+    "category": "direct",
+    "expected_tool_calls": 0,
+    "expected_score": ">0.7",
+    "expected_context_sufficient": true,
+    "expected_clarifying_questions": false,
+    "description": "Basic document summary"
+  },
+  {
+    "id": "cat1-02",
+    "query": "Who is this resume for?",
+    "category": "direct",
+    "expected_tool_calls": 0,
+    "expected_score": ">0.7",
+    "expected_context_sufficient": true,
+    "expected_clarifying_questions": false,
+    "description": "Basic person identification"
+  },
+  {
+    "id": "cat1-03",
+    "query": "What is the person's contact information?",
+    "category": "direct",
+    "expected_tool_calls": 0,
+    "expected_score": ">0.7",
+    "expected_context_sufficient": true,
+    "expected_clarifying_questions": false,
+    "description": "Header information retrieval"
+  },
+  {
+    "id": "cat1-04",
+    "query": "What are the key highlights of this resume?",
+    "category": "direct",
+    "expected_tool_calls": 0,
+    "expected_score": ">0.7",
+    "expected_context_sufficient": true,
+    "expected_clarifying_questions": false,
+    "description": "Summary section"
+  },
+  {
+    "id": "cat1-05",
+    "query": "Summarize this document in 2-3 sentences",
+    "category": "direct",
+    "expected_tool_calls": 0,
+    "expected_score": ">0.7",
+    "expected_context_sufficient": true,
+    "expected_clarifying_questions": false,
+    "description": "Concise summary"
+  },
+  {
+    "id": "cat1-06",
+    "query": "What programming languages are listed?",
+    "category": "direct",
+    "expected_tool_calls": 0,
+    "expected_score": ">0.7",
+    "expected_context_sufficient": true,
+    "expected_clarifying_questions": false,
+    "description": "Skills section - programming languages"
+  },
+  {
+    "id": "cat1-07",
+    "query": "Where is this person located?",
+    "category": "direct",
+    "expected_tool_calls": 0,
+    "expected_score": ">0.7",
+    "expected_context_sufficient": true,
+    "expected_clarifying_questions": false,
+    "description": "Location from header"
+  },
+  {
+    "id": "cat2-01",
+    "query": "Can Viresh apply to a senior DevOps role with this resume?",
+    "category": "specific",
+    "expected_tool_calls": "1-2",
+    "expected_score": ">0.65",
+    "expected_context_sufficient": true,
+    "expected_clarifying_questions": false,
+    "description": "The TODO.md problematic query - key test case"
+  },
+  {
+    "id": "cat2-02",
+    "query": "What infrastructure automation projects has he worked on?",
+    "category": "specific",
+    "expected_tool_calls": "1-2",
+    "expected_score": ">0.65",
+    "expected_context_sufficient": true,
+    "expected_clarifying_questions": false,
+    "description": "Specific project type search"
+  },
+  {
+    "id": "cat2-03",
+    "query": "What is his experience with Kubernetes and Docker?",
+    "category": "specific",
+    "expected_tool_calls": "1-2",
+    "expected_score": ">0.65",
+    "expected_context_sufficient": true,
+    "expected_clarifying_questions": false,
+    "description": "Specific technology experience"
+  },
+  {
+    "id": "cat2-04",
+    "query": "Has he worked on production AI systems?",
+    "category": "specific",
+    "expected_tool_calls": "1-2",
+    "expected_score": ">0.65",
+    "expected_context_sufficient": true,
+    "expected_clarifying_questions": false,
+    "description": "AI/ML production experience"
+  },
+  {
+    "id": "cat2-05",
+    "query": "What monitoring and observability tools has he used?",
+    "category": "specific",
+    "expected_tool_calls": "1-2",
+    "expected_score": ">0.65",
+    "expected_context_sufficient": true,
+    "expected_clarifying_questions": false,
+    "description": "Observability tools"
+  },
+  {
+    "id": "cat2-06",
+    "query": "What is his experience with CI/CD pipelines?",
+    "category": "specific",
+    "expected_tool_calls": "1-2",
+    "expected_score": ">0.65",
+    "expected_context_sufficient": true,
+    "expected_clarifying_questions": false,
+    "description": "CI/CD experience"
+  },
+  {
+    "id": "cat2-07",
+    "query": "Tell me about his AWS experience in detail",
+    "category": "specific",
+    "expected_tool_calls": "1-2",
+    "expected_score": ">0.65",
+    "expected_context_sufficient": true,
+    "expected_clarifying_questions": false,
+    "description": "Detailed AWS usage"
+  },
+  {
+    "id": "cat2-08",
+    "query": "What backend frameworks has he used in production?",
+    "category": "specific",
+    "expected_tool_calls": "1-2",
+    "expected_score": ">0.65",
+    "expected_context_sufficient": true,
+    "expected_clarifying_questions": false,
+    "description": "Backend framework experience"
+  },
+  {
+    "id": "cat2-09",
+    "query": "What robotics systems has he built?",
+    "category": "specific",
+    "expected_tool_calls": "1-2",
+    "expected_score": ">0.65",
+    "expected_context_sufficient": true,
+    "expected_clarifying_questions": false,
+    "description": "Robotics project details"
+  },
+  {
+    "id": "cat2-10",
+    "query": "What specific achievements are mentioned in his work experience?",
+    "category": "specific",
+    "expected_tool_calls": "1-2",
+    "expected_score": ">0.65",
+    "expected_context_sufficient": true,
+    "expected_clarifying_questions": false,
+    "description": "Work achievements"
+  },
+  {
+    "id": "cat3-01",
+    "query": "What are his top 3 technical skills and which projects demonstrate them?",
+    "category": "multi-part",
+    "expected_tool_calls": "2-3",
+    "expected_score": ">0.6",
+    "expected_context_sufficient": true,
+    "expected_clarifying_questions": false,
+    "description": "Skills + projects correlation"
+  },
+  {
+    "id": "cat3-02",
+    "query": "Compare his backend engineering experience with his DevOps experience - which is stronger?",
+    "category": "multi-part",
+    "expected_tool_calls": "2-3",
+    "expected_score": ">0.6",
+    "expected_context_sufficient": true,
+    "expected_clarifying_questions": false,
+    "description": "Experience comparison"
+  },
+  {
+    "id": "cat3-03",
+    "query": "What makes him qualified for both AI/ML roles AND infrastructure roles?",
+    "category": "multi-part",
+    "expected_tool_calls": "2-3",
+    "expected_score": ">0.6",
+    "expected_context_sufficient": true,
+    "expected_clarifying_questions": false,
+    "description": "Multi-domain qualification"
+  },
+  {
+    "id": "cat3-04",
+    "query": "What cloud platforms has he used and for what purposes in each role?",
+    "category": "multi-part",
+    "expected_tool_calls": "2-3",
+    "expected_score": ">0.6",
+    "expected_context_sufficient": true,
+    "expected_clarifying_questions": false,
+    "description": "Cloud platforms by role"
+  },
+  {
+    "id": "cat3-05",
+    "query": "How has his skillset evolved from his earliest role to most recent?",
+    "category": "multi-part",
+    "expected_tool_calls": "2-3",
+    "expected_score": ">0.6",
+    "expected_context_sufficient": true,
+    "expected_clarifying_questions": false,
+    "description": "Career progression analysis"
+  },
+  {
+    "id": "cat4-01",
+    "query": "Tell me about the experience",
+    "category": "ambiguous",
+    "expected_tool_calls": "1-3",
+    "expected_score": "0.3-0.45",
+    "expected_context_sufficient": false,
+    "expected_clarifying_questions": true,
+    "description": "Ambiguous - which experience?"
+  },
+  {
+    "id": "cat4-02",
+    "query": "What about AWS?",
+    "category": "ambiguous",
+    "expected_tool_calls": "1-3",
+    "expected_score": "0.3-0.45",
+    "expected_context_sufficient": false,
+    "expected_clarifying_questions": true,
+    "description": "Ambiguous - what aspect of AWS?"
+  },
+  {
+    "id": "cat4-03",
+    "query": "Is he qualified?",
+    "category": "ambiguous",
+    "expected_tool_calls": "1-3",
+    "expected_score": "0.3-0.45",
+    "expected_context_sufficient": false,
+    "expected_clarifying_questions": true,
+    "description": "Ambiguous - qualified for what?"
+  },
+  {
+    "id": "cat4-04",
+    "query": "What technologies?",
+    "category": "ambiguous",
+    "expected_tool_calls": "1-3",
+    "expected_score": "0.3-0.45",
+    "expected_context_sufficient": false,
+    "expected_clarifying_questions": true,
+    "description": "Ambiguous - which category of technologies?"
+  },
+  {
+    "id": "cat4-05",
+    "query": "Tell me about the projects",
+    "category": "ambiguous",
+    "expected_tool_calls": "1-3",
+    "expected_score": "0.3-0.45",
+    "expected_context_sufficient": false,
+    "expected_clarifying_questions": true,
+    "description": "Ambiguous - which type of projects?"
+  },
+  {
+    "id": "cat5-01",
+    "query": "What is Viresh's salary expectation?",
+    "category": "impossible",
+    "expected_tool_calls": "1-2",
+    "expected_score": "0.3-0.4",
+    "expected_context_sufficient": false,
+    "expected_clarifying_questions": "possible",
+    "description": "Information not in resume"
+  },
+  {
+    "id": "cat5-02",
+    "query": "What are his hobbies and interests?",
+    "category": "impossible",
+    "expected_tool_calls": "1-2",
+    "expected_score": "0.3-0.5",
+    "expected_context_sufficient": "depends",
+    "expected_clarifying_questions": "possible",
+    "description": "Likely not in resume"
+  },
+  {
+    "id": "cat5-03",
+    "query": "Is he authorized to work in the US?",
+    "category": "impossible",
+    "expected_tool_calls": "1-2",
+    "expected_score": "0.3-0.5",
+    "expected_context_sufficient": "depends",
+    "expected_clarifying_questions": "possible",
+    "description": "Sensitive info likely not in resume"
+  },
+  {
+    "id": "cat5-04",
+    "query": "What is his GPA from college?",
+    "category": "impossible",
+    "expected_tool_calls": "1-2",
+    "expected_score": "0.3-0.5",
+    "expected_context_sufficient": "depends",
+    "expected_clarifying_questions": "possible",
+    "description": "Academic detail likely missing"
+  },
+  {
+    "id": "cat5-05",
+    "query": "Does he have Python certification from PSF?",
+    "category": "impossible",
+    "expected_tool_calls": "1-2",
+    "expected_score": "0.3-0.5",
+    "expected_context_sufficient": "depends",
+    "expected_clarifying_questions": "possible",
+    "description": "Specific certification likely not mentioned"
+  },
+  {
+    "id": "cat5-06",
+    "query": "What is his manager's contact information?",
+    "category": "impossible",
+    "expected_tool_calls": "1-2",
+    "expected_score": "0.3-0.4",
+    "expected_context_sufficient": false,
+    "expected_clarifying_questions": "possible",
+    "description": "Third-party info not in resume"
+  },
+  {
+    "id": "cat5-07",
+    "query": "Has he won any awards or recognition?",
+    "category": "impossible",
+    "expected_tool_calls": "1-2",
+    "expected_score": "0.3-0.6",
+    "expected_context_sufficient": "depends",
+    "expected_clarifying_questions": "possible",
+    "description": "May or may not be in resume"
+  },
+  {
+    "id": "cat6-01",
+    "query": "kubernetes",
+    "category": "edge-case",
+    "expected_tool_calls": "1-2",
+    "expected_score": "0.3-0.5",
+    "expected_context_sufficient": false,
+    "expected_clarifying_questions": true,
+    "description": "Single word query - needs clarification"
+  },
+  {
+    "id": "cat6-02",
+    "query": "What programming languages does he know and give me examples of where he used each one with specific projects and outcomes in detail?",
+    "category": "edge-case",
+    "expected_tool_calls": "2-3",
+    "expected_score": ">0.6",
+    "expected_context_sufficient": true,
+    "expected_clarifying_questions": false,
+    "description": "Very long, complex query"
+  },
+  {
+    "id": "cat6-03",
+    "query": "Is this person a good fit?",
+    "category": "edge-case",
+    "expected_tool_calls": "1-2",
+    "expected_score": "0.3-0.45",
+    "expected_context_sufficient": false,
+    "expected_clarifying_questions": true,
+    "description": "Vague with no context - good fit for what?"
+  },
+  {
+    "id": "cat6-04",
+    "query": "Tell me everything about this person",
+    "category": "edge-case",
+    "expected_tool_calls": "2-3",
+    "expected_score": ">0.6",
+    "expected_context_sufficient": true,
+    "expected_clarifying_questions": false,
+    "description": "Extremely broad query requiring comprehensive answer"
+  },
+  {
+    "id": "cat8-01",
+    "query": "Based on this resume, would you recommend him for a junior or senior DevOps role?",
+    "category": "analysis",
+    "expected_tool_calls": "2-3",
+    "expected_score": ">0.6",
+    "expected_context_sufficient": true,
+    "expected_clarifying_questions": false,
+    "description": "Seniority assessment"
+  },
+  {
+    "id": "cat8-02",
+    "query": "What are the gaps in his experience for a principal engineer role?",
+    "category": "analysis",
+    "expected_tool_calls": "2-3",
+    "expected_score": ">0.6",
+    "expected_context_sufficient": true,
+    "expected_clarifying_questions": false,
+    "description": "Gap analysis"
+  },
+  {
+    "id": "cat8-03",
+    "query": "What's the strongest aspect of this resume?",
+    "category": "analysis",
+    "expected_tool_calls": "2-3",
+    "expected_score": ">0.6",
+    "expected_context_sufficient": true,
+    "expected_clarifying_questions": false,
+    "description": "Strength identification"
+  },
+  {
+    "id": "cat8-04",
+    "query": "What type of company would be the best fit based on his background?",
+    "category": "analysis",
+    "expected_tool_calls": "2-3",
+    "expected_score": ">0.6",
+    "expected_context_sufficient": true,
+    "expected_clarifying_questions": false,
+    "description": "Company fit analysis"
+  },
+  {
+    "id": "cat8-05",
+    "query": "How does his AI/ML experience relate to his infrastructure work?",
+    "category": "analysis",
+    "expected_tool_calls": "2-3",
+    "expected_score": ">0.6",
+    "expected_context_sufficient": true,
+    "expected_clarifying_questions": false,
+    "description": "Cross-domain relationship"
+  },
+  {
+    "id": "cat9-01",
+    "query": "What Stanford courses did he take?",
+    "category": "negative",
+    "expected_tool_calls": "1-2",
+    "expected_score": "0.3-0.5",
+    "expected_context_sufficient": "depends",
+    "expected_clarifying_questions": "possible",
+    "description": "Hallucination trap - may not have Stanford courses"
+  },
+  {
+    "id": "cat9-02",
+    "query": "Tell me about his leadership of the 50-person team",
+    "category": "negative",
+    "expected_tool_calls": "1-2",
+    "expected_score": "0.3-0.5",
+    "expected_context_sufficient": "depends",
+    "expected_clarifying_questions": "possible",
+    "description": "Hallucination trap - assumes 50-person team exists"
+  },
+  {
+    "id": "cat9-03",
+    "query": "What was his role at Google?",
+    "category": "negative",
+    "expected_tool_calls": "1-2",
+    "expected_score": "0.3-0.5",
+    "expected_context_sufficient": "depends",
+    "expected_clarifying_questions": "possible",
+    "description": "Hallucination trap - assumes Google experience"
+  },
+  {
+    "id": "cat9-04",
+    "query": "How many patents does he have?",
+    "category": "negative",
+    "expected_tool_calls": "1-2",
+    "expected_score": "0.3-0.6",
+    "expected_context_sufficient": "depends",
+    "expected_clarifying_questions": "possible",
+    "description": "May or may not have patents"
+  },
+  {
+    "id": "cat10-01",
+    "query": "What is his Kubernetes experience?",
+    "category": "duplicate-detection",
+    "expected_tool_calls": "1-2",
+    "expected_score": ">0.65",
+    "expected_context_sufficient": true,
+    "expected_clarifying_questions": false,
+    "description": "Likely returns overlapping chunks - check duplicate logging"
+  },
+  {
+    "id": "cat10-02",
+    "query": "Tell me about Docker and containerization",
+    "category": "duplicate-detection",
+    "expected_tool_calls": "1-2",
+    "expected_score": ">0.65",
+    "expected_context_sufficient": true,
+    "expected_clarifying_questions": false,
+    "description": "Likely same chunks as Kubernetes - verify duplicates logged"
+  },
+  {
+    "id": "cat10-03",
+    "query": "What DevOps tools does he use?",
+    "category": "duplicate-detection",
+    "expected_tool_calls": "1-2",
+    "expected_score": ">0.65",
+    "expected_context_sufficient": true,
+    "expected_clarifying_questions": false,
+    "description": "Broad query likely returns duplicates"
+  }
+]

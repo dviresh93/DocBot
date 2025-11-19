@@ -1,1 +1,1 @@
-# BizGenie AI Chatbot Application
+# DocBot AI Chatbot Application

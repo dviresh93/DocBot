@@ -30,6 +30,14 @@ class EvaluationResult(BaseModel):
     reasoning: str
     passed: bool
     suggestions: Optional[List[str]] = None
+    context_sufficient: bool = Field(
+        default=True,
+        description="Whether the retrieved context was sufficient to answer the question"
+    )
+    clarifying_questions: Optional[List[str]] = Field(
+        default=None,
+        description="Questions to ask the user if context was insufficient"
+    )
 
 class ChatResponse(BaseModel):
     answer: str
@@ -40,6 +48,10 @@ class ChatResponse(BaseModel):
     attempts: int = Field(default=1, description="Number of generation attempts made")
     improved: bool = Field(default=False, description="Whether answer was improved through retry")
     request_id: Optional[str] = None
+    clarifying_questions: Optional[List[str]] = Field(
+        default=None,
+        description="Questions to help user provide more context if needed"
+    )
 
 class HealthResponse(BaseModel):
     status: str

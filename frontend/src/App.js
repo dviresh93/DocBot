@@ -17,7 +17,7 @@ function App() {
   return (
     <div className="App">
       <header className="App-header">
-        <h1>BizGenie AI Chatbot</h1>
+        <h1>DocBot AI Chatbot</h1>
         <p>Document Q&A with RAG and LLM Evaluation</p>
       </header>
 
@@ -37,6 +37,11 @@ function App() {
       </main>
 
       <footer className="App-footer">
+        <div className="reports">
+          <h3>Reports</h3>
+          <a href="/conversation_log.pdf" target="_blank" rel="noopener noreferrer">View Conversation Log</a>
+          <a href="/evaluation_log.pdf" target="_blank" rel="noopener noreferrer">View Evaluation Report</a>
+        </div>
         <p>Powered by Claude AI | Built with FastAPI & React</p>
       </footer>
     </div>

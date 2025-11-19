@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JSON File Viewer</title>
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            line-height: 1.6;
+            margin: 20px;
+            background-color: #f8f9fa;
+            color: #212529;
+        }
+        h1, h2 {
+            border-bottom: 2px solid #dee2e6;
+            padding-bottom: 10px;
+        }
+        .json-container {
+            border: 1px solid #dee2e6;
+            border-radius: 5px;
+            padding: 15px;
+            margin-bottom: 15px;
+            background-color: #fff;
+        }
+        .json-key {
+            color: #c92a2a;
+            font-weight: bold;
+        }
+        .json-string {
+            color: #2f9e44;
+        }
+        .json-number {
+            color: #1971c2;
+        }
+        .json-boolean {
+            color: #f59f00;
+        }
+        .collapsible {
+            cursor: pointer;
+            user-select: none;
+        }
+        .collapsible::before {
+            content: '▼ '; /* Down arrow for expanded by default */
+            display: inline-block;
+            transition: transform 0.2s;
+        }
+        .collapsible.collapsed::before {
+            content: '▶ '; /* Right arrow for collapsed */
+            transform: rotate(0deg);
+        }
+        .nested {
+            display: block; /* Expanded by default */
+            margin-left: 20px;
+        }
+        .nested.collapsed {
+            display: none; /* Collapsed state */
+        }
+    </style>
+</head>
+<body>
+    <h1>JSON File Viewer</h1>
+    <input type="file" id="fileInput" accept=".json">
+    <h2 id="fileName"></h2>
+    <div id="json-display"></div>
+
+    <script>
+        document.getElementById('fileInput').addEventListener('change', handleFileSelect, false);
+
+        function handleFileSelect(event) {
+            const file = event.target.files[0];
+            if (!file) return;
+
+            document.getElementById('fileName').textContent = `Viewing: ${file.name}`;
+            const reader = new FileReader();
+            reader.onload = e => renderJson(e.target.result);
+            reader.readAsText(file);
+        }
+
+        function renderJson(contents) {
+            const display = document.getElementById('json-display');
+            display.innerHTML = '';
+
+            try {
+                let data;
+                try {
+                    data = JSON.parse(contents);
+                    display.appendChild(createJsonTree(data));
+                } catch (e) {
+                    const lines = contents.trim().split('\n');
+                    lines.forEach((line, index) => {
+                        if (line.trim() === '') return;
+                        const lineData = JSON.parse(line);
+                        const container = document.createElement('div');
+                        container.className = 'json-container';
+                        container.innerHTML = `<h3>Record ${index + 1}</h3>`;
+                        container.appendChild(createJsonTree(lineData));
+                        display.appendChild(container);
+                    });
+                }
+            } catch (error) {
+                display.innerHTML = '<p>Error parsing file. Please ensure it is a valid JSON file.</p>';
+                console.error('Error:', error);
+            }
+
+            addCollapsibleEventListeners();
+        }
+
+        function createJsonTree(data) {
+            const container = document.createElement('div');
+            for (const key in data) {
+                const value = data[key];
+                const element = document.createElement('div');
+                const keySpan = document.createElement('span');
+                keySpan.className = 'json-key';
+                keySpan.textContent = `"${key}": `;
+                element.appendChild(keySpan);
+
+                if (typeof value === 'object' && value !== null) {
+                    const collapsibleSpan = document.createElement('span');
+                    collapsibleSpan.className = 'collapsible'; // Initially expanded
+                    collapsibleSpan.textContent = Array.isArray(value) ? '[...]': '{...}';
+                    element.appendChild(collapsibleSpan);
+
+                    const nestedDiv = document.createElement('div');
+                    nestedDiv.className = 'nested'; // Initially expanded
+                    nestedDiv.appendChild(createJsonTree(value));
+                    element.appendChild(nestedDiv);
+                } else {
+                    const valueSpan = document.createElement('span');
+                    if (typeof value === 'string') {
+                        valueSpan.className = 'json-string';
+                        valueSpan.textContent = `"${value}"`;
+                    } else if (typeof value === 'number') {
+                        valueSpan.className = 'json-number';
+                        valueSpan.textContent = value;
+                    } else if (typeof value === 'boolean') {
+                        valueSpan.className = 'json-boolean';
+                        valueSpan.textContent = value;
+                    } else {
+                        valueSpan.textContent = 'null';
+                    }
+                    element.appendChild(valueSpan);
+                }
+                container.appendChild(element);
+            }
+            return container;
+        }
+
+        function addCollapsibleEventListeners() {
+            const collapsibles = document.querySelectorAll('.collapsible');
+            collapsibles.forEach(collapsible => {
+                collapsible.addEventListener('click', function() {
+                    this.classList.toggle('collapsed'); // Toggle collapsed class
+                    const content = this.nextElementSibling;
+                    content.classList.toggle('collapsed'); // Toggle collapsed class for content
+                });
+            });
+        }
+    </script>
+</body>
+</html>
