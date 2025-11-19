@@ -1,0 +1,645 @@
+2025-11-19 00:54:35,782 - bizgenie - INFO - Configuration loaded successfully
+2025-11-19 00:54:36,889 - bizgenie - INFO - Configuration loaded successfully
+2025-11-19 00:54:37,856 - bizgenie - INFO - Configuration loaded successfully
+2025-11-19 00:54:39,071 - bizgenie - INFO - Configuration loaded successfully
+2025-11-19 00:54:40,686 - bizgenie - INFO - Configuration loaded successfully
+2025-11-19 00:54:43,072 - bizgenie - INFO - Configuration loaded successfully
+2025-11-19 00:54:47,048 - bizgenie - INFO - Configuration loaded successfully
+2025-11-19 00:54:54,282 - bizgenie - INFO - Configuration loaded successfully
+2025-11-19 00:55:07,854 - bizgenie - INFO - Configuration loaded successfully
+2025-11-19 00:55:34,297 - bizgenie - INFO - Configuration loaded successfully
+2025-11-19 00:55:48,452 - bizgenie - INFO - Configuration loaded successfully
+2025-11-19 00:55:49,541 - bizgenie - INFO - Configuration loaded successfully
+2025-11-19 00:55:50,581 - bizgenie - INFO - Configuration loaded successfully
+2025-11-19 00:55:51,753 - bizgenie - INFO - Configuration loaded successfully
+2025-11-19 00:55:53,356 - bizgenie - INFO - Configuration loaded successfully
+2025-11-19 00:55:55,754 - bizgenie - INFO - Configuration loaded successfully
+2025-11-19 00:55:59,786 - bizgenie - INFO - Configuration loaded successfully
+2025-11-19 00:56:06,962 - bizgenie - INFO - Configuration loaded successfully
+2025-11-19 00:56:20,537 - bizgenie - INFO - Configuration loaded successfully
+2025-11-19 00:56:46,976 - bizgenie - INFO - Configuration loaded successfully
+2025-11-19 00:57:33,041 - bizgenie - INFO - Configuration loaded successfully
+2025-11-19 00:57:34,237 - bizgenie - INFO - Configuration loaded successfully
+2025-11-19 00:57:35,472 - bizgenie - INFO - Configuration loaded successfully
+2025-11-19 00:57:36,688 - bizgenie - INFO - Configuration loaded successfully
+2025-11-19 00:57:38,278 - bizgenie - INFO - Configuration loaded successfully
+2025-11-19 00:57:40,706 - bizgenie - INFO - Configuration loaded successfully
+2025-11-19 00:57:44,684 - bizgenie - INFO - Configuration loaded successfully
+2025-11-19 00:57:51,859 - bizgenie - INFO - Configuration loaded successfully
+2025-11-19 00:58:05,488 - bizgenie - INFO - Configuration loaded successfully
+2025-11-19 00:58:31,844 - bizgenie - INFO - Configuration loaded successfully
+2025-11-19 01:04:15,932 - bizgenie - INFO - Configuration loaded successfully
+2025-11-19 01:04:16,360 - bizgenie - INFO - DocumentProcessor initialized
+2025-11-19 01:04:16,360 - bizgenie - INFO - Initializing ChromaDB at /app/chroma_db
+2025-11-19 01:04:17,488 - chromadb.telemetry.product.posthog - ERROR - Failed to send telemetry event ClientStartEvent: capture() takes 1 positional argument but 3 were given
+2025-11-19 01:04:17,581 - chromadb.telemetry.product.posthog - ERROR - Failed to send telemetry event ClientCreateCollectionEvent: capture() takes 1 positional argument but 3 were given
+2025-11-19 01:04:17,581 - bizgenie - INFO - VectorStore initialized successfully
+2025-11-19 01:04:17,718 - bizgenie - INFO - Initializing ChromaDB at /app/chroma_db
+2025-11-19 01:04:17,719 - chromadb.telemetry.product.posthog - ERROR - Failed to send telemetry event ClientStartEvent: capture() takes 1 positional argument but 3 were given
+2025-11-19 01:04:17,720 - chromadb.telemetry.product.posthog - ERROR - Failed to send telemetry event ClientCreateCollectionEvent: capture() takes 1 positional argument but 3 were given
+2025-11-19 01:04:17,720 - bizgenie - INFO - VectorStore initialized successfully
+2025-11-19 01:04:17,720 - bizgenie - INFO - Initializing LLM Service with Claude
+2025-11-19 01:04:19,028 - bizgenie - INFO - Configuration loaded successfully
+2025-11-19 01:04:19,245 - bizgenie - INFO - DocumentProcessor initialized
+2025-11-19 01:04:19,245 - bizgenie - INFO - Initializing ChromaDB at /app/chroma_db
+2025-11-19 01:04:19,412 - chromadb.telemetry.product.posthog - ERROR - Failed to send telemetry event ClientStartEvent: capture() takes 1 positional argument but 3 were given
+2025-11-19 01:04:19,413 - chromadb.telemetry.product.posthog - ERROR - Failed to send telemetry event ClientCreateCollectionEvent: capture() takes 1 positional argument but 3 were given
+2025-11-19 01:04:19,413 - bizgenie - INFO - VectorStore initialized successfully
+2025-11-19 01:04:19,513 - bizgenie - INFO - Initializing ChromaDB at /app/chroma_db
+2025-11-19 01:04:19,514 - chromadb.telemetry.product.posthog - ERROR - Failed to send telemetry event ClientStartEvent: capture() takes 1 positional argument but 3 were given
+2025-11-19 01:04:19,515 - chromadb.telemetry.product.posthog - ERROR - Failed to send telemetry event ClientCreateCollectionEvent: capture() takes 1 positional argument but 3 were given
+2025-11-19 01:04:19,515 - bizgenie - INFO - VectorStore initialized successfully
+2025-11-19 01:04:19,515 - bizgenie - INFO - Initializing LLM Service with Claude
+2025-11-19 01:04:20,527 - bizgenie - INFO - Configuration loaded successfully
+2025-11-19 01:04:20,785 - bizgenie - INFO - DocumentProcessor initialized
+2025-11-19 01:04:20,786 - bizgenie - INFO - Initializing ChromaDB at /app/chroma_db
+2025-11-19 01:04:20,991 - chromadb.telemetry.product.posthog - ERROR - Failed to send telemetry event ClientStartEvent: capture() takes 1 positional argument but 3 were given
+2025-11-19 01:04:20,992 - chromadb.telemetry.product.posthog - ERROR - Failed to send telemetry event ClientCreateCollectionEvent: capture() takes 1 positional argument but 3 were given
+2025-11-19 01:04:20,993 - bizgenie - INFO - VectorStore initialized successfully
+2025-11-19 01:04:21,118 - bizgenie - INFO - Initializing ChromaDB at /app/chroma_db
+2025-11-19 01:04:21,119 - chromadb.telemetry.product.posthog - ERROR - Failed to send telemetry event ClientStartEvent: capture() takes 1 positional argument but 3 were given
+2025-11-19 01:04:21,120 - chromadb.telemetry.product.posthog - ERROR - Failed to send telemetry event ClientCreateCollectionEvent: capture() takes 1 positional argument but 3 were given
+2025-11-19 01:04:21,121 - bizgenie - INFO - VectorStore initialized successfully
+2025-11-19 01:04:21,121 - bizgenie - INFO - Initializing LLM Service with Claude
+2025-11-19 01:04:22,383 - bizgenie - INFO - Configuration loaded successfully
+2025-11-19 01:04:22,692 - bizgenie - INFO - DocumentProcessor initialized
+2025-11-19 01:04:22,693 - bizgenie - INFO - Initializing ChromaDB at /app/chroma_db
+2025-11-19 01:04:22,896 - chromadb.telemetry.product.posthog - ERROR - Failed to send telemetry event ClientStartEvent: capture() takes 1 positional argument but 3 were given
+2025-11-19 01:04:22,898 - chromadb.telemetry.product.posthog - ERROR - Failed to send telemetry event ClientCreateCollectionEvent: capture() takes 1 positional argument but 3 were given
+2025-11-19 01:04:22,898 - bizgenie - INFO - VectorStore initialized successfully
+2025-11-19 01:04:23,037 - bizgenie - INFO - Initializing ChromaDB at /app/chroma_db
+2025-11-19 01:04:23,038 - chromadb.telemetry.product.posthog - ERROR - Failed to send telemetry event ClientStartEvent: capture() takes 1 positional argument but 3 were given
+2025-11-19 01:04:23,039 - chromadb.telemetry.product.posthog - ERROR - Failed to send telemetry event ClientCreateCollectionEvent: capture() takes 1 positional argument but 3 were given
+2025-11-19 01:04:23,039 - bizgenie - INFO - VectorStore initialized successfully
+2025-11-19 01:04:23,039 - bizgenie - INFO - Initializing LLM Service with Claude
+2025-11-19 01:04:24,895 - bizgenie - INFO - Configuration loaded successfully
+2025-11-19 01:04:25,118 - bizgenie - INFO - DocumentProcessor initialized
+2025-11-19 01:04:25,118 - bizgenie - INFO - Initializing ChromaDB at /app/chroma_db
+2025-11-19 01:04:25,288 - chromadb.telemetry.product.posthog - ERROR - Failed to send telemetry event ClientStartEvent: capture() takes 1 positional argument but 3 were given
+2025-11-19 01:04:25,289 - chromadb.telemetry.product.posthog - ERROR - Failed to send telemetry event ClientCreateCollectionEvent: capture() takes 1 positional argument but 3 were given
+2025-11-19 01:04:25,290 - bizgenie - INFO - VectorStore initialized successfully
+2025-11-19 01:04:25,386 - bizgenie - INFO - Initializing ChromaDB at /app/chroma_db
+2025-11-19 01:04:25,387 - chromadb.telemetry.product.posthog - ERROR - Failed to send telemetry event ClientStartEvent: capture() takes 1 positional argument but 3 were given
+2025-11-19 01:04:25,388 - chromadb.telemetry.product.posthog - ERROR - Failed to send telemetry event ClientCreateCollectionEvent: capture() takes 1 positional argument but 3 were given
+2025-11-19 01:04:25,388 - bizgenie - INFO - VectorStore initialized successfully
+2025-11-19 01:04:25,388 - bizgenie - INFO - Initializing LLM Service with Claude
+2025-11-19 01:04:27,742 - bizgenie - INFO - Configuration loaded successfully
+2025-11-19 01:04:28,004 - bizgenie - INFO - DocumentProcessor initialized
+2025-11-19 01:04:28,004 - bizgenie - INFO - Initializing ChromaDB at /app/chroma_db
+2025-11-19 01:04:28,188 - chromadb.telemetry.product.posthog - ERROR - Failed to send telemetry event ClientStartEvent: capture() takes 1 positional argument but 3 were given
+2025-11-19 01:04:28,190 - chromadb.telemetry.product.posthog - ERROR - Failed to send telemetry event ClientCreateCollectionEvent: capture() takes 1 positional argument but 3 were given
+2025-11-19 01:04:28,190 - bizgenie - INFO - VectorStore initialized successfully
+2025-11-19 01:04:28,319 - bizgenie - INFO - Initializing ChromaDB at /app/chroma_db
+2025-11-19 01:04:28,320 - chromadb.telemetry.product.posthog - ERROR - Failed to send telemetry event ClientStartEvent: capture() takes 1 positional argument but 3 were given
+2025-11-19 01:04:28,321 - chromadb.telemetry.product.posthog - ERROR - Failed to send telemetry event ClientCreateCollectionEvent: capture() takes 1 positional argument but 3 were given
+2025-11-19 01:04:28,321 - bizgenie - INFO - VectorStore initialized successfully
+2025-11-19 01:04:28,321 - bizgenie - INFO - Initializing LLM Service with Claude
+2025-11-19 01:04:32,367 - bizgenie - INFO - Configuration loaded successfully
+2025-11-19 01:04:32,637 - bizgenie - INFO - DocumentProcessor initialized
+2025-11-19 01:04:32,637 - bizgenie - INFO - Initializing ChromaDB at /app/chroma_db
+2025-11-19 01:04:32,825 - chromadb.telemetry.product.posthog - ERROR - Failed to send telemetry event ClientStartEvent: capture() takes 1 positional argument but 3 were given
+2025-11-19 01:04:32,826 - chromadb.telemetry.product.posthog - ERROR - Failed to send telemetry event ClientCreateCollectionEvent: capture() takes 1 positional argument but 3 were given
+2025-11-19 01:04:32,827 - bizgenie - INFO - VectorStore initialized successfully
+2025-11-19 01:04:32,950 - bizgenie - INFO - Initializing ChromaDB at /app/chroma_db
+2025-11-19 01:04:32,951 - chromadb.telemetry.product.posthog - ERROR - Failed to send telemetry event ClientStartEvent: capture() takes 1 positional argument but 3 were given
+2025-11-19 01:04:32,952 - chromadb.telemetry.product.posthog - ERROR - Failed to send telemetry event ClientCreateCollectionEvent: capture() takes 1 positional argument but 3 were given
+2025-11-19 01:04:32,952 - bizgenie - INFO - VectorStore initialized successfully
+2025-11-19 01:04:32,952 - bizgenie - INFO - Initializing LLM Service with Claude
+2025-11-19 01:04:40,204 - bizgenie - INFO - Configuration loaded successfully
+2025-11-19 01:04:40,499 - bizgenie - INFO - DocumentProcessor initialized
+2025-11-19 01:04:40,499 - bizgenie - INFO - Initializing ChromaDB at /app/chroma_db
+2025-11-19 01:04:40,694 - chromadb.telemetry.product.posthog - ERROR - Failed to send telemetry event ClientStartEvent: capture() takes 1 positional argument but 3 were given
+2025-11-19 01:04:40,696 - chromadb.telemetry.product.posthog - ERROR - Failed to send telemetry event ClientCreateCollectionEvent: capture() takes 1 positional argument but 3 were given
+2025-11-19 01:04:40,696 - bizgenie - INFO - VectorStore initialized successfully
+2025-11-19 01:04:40,813 - bizgenie - INFO - Initializing ChromaDB at /app/chroma_db
+2025-11-19 01:04:40,814 - chromadb.telemetry.product.posthog - ERROR - Failed to send telemetry event ClientStartEvent: capture() takes 1 positional argument but 3 were given
+2025-11-19 01:04:40,815 - chromadb.telemetry.product.posthog - ERROR - Failed to send telemetry event ClientCreateCollectionEvent: capture() takes 1 positional argument but 3 were given
+2025-11-19 01:04:40,815 - bizgenie - INFO - VectorStore initialized successfully
+2025-11-19 01:04:40,815 - bizgenie - INFO - Initializing LLM Service with Claude
+2025-11-19 01:04:54,423 - bizgenie - INFO - Configuration loaded successfully
+2025-11-19 01:04:54,713 - bizgenie - INFO - DocumentProcessor initialized
+2025-11-19 01:04:54,713 - bizgenie - INFO - Initializing ChromaDB at /app/chroma_db
+2025-11-19 01:04:54,910 - chromadb.telemetry.product.posthog - ERROR - Failed to send telemetry event ClientStartEvent: capture() takes 1 positional argument but 3 were given
+2025-11-19 01:04:54,911 - chromadb.telemetry.product.posthog - ERROR - Failed to send telemetry event ClientCreateCollectionEvent: capture() takes 1 positional argument but 3 were given
+2025-11-19 01:04:54,911 - bizgenie - INFO - VectorStore initialized successfully
+2025-11-19 01:04:55,030 - bizgenie - INFO - Initializing ChromaDB at /app/chroma_db
+2025-11-19 01:04:55,031 - chromadb.telemetry.product.posthog - ERROR - Failed to send telemetry event ClientStartEvent: capture() takes 1 positional argument but 3 were given
+2025-11-19 01:04:55,032 - chromadb.telemetry.product.posthog - ERROR - Failed to send telemetry event ClientCreateCollectionEvent: capture() takes 1 positional argument but 3 were given
+2025-11-19 01:04:55,032 - bizgenie - INFO - VectorStore initialized successfully
+2025-11-19 01:04:55,032 - bizgenie - INFO - Initializing LLM Service with Claude
+2025-11-19 01:07:24,160 - bizgenie - INFO - Configuration loaded successfully
+2025-11-19 01:07:24,599 - bizgenie - INFO - DocumentProcessor initialized
+2025-11-19 01:07:24,599 - bizgenie - INFO - Initializing ChromaDB at /app/chroma_db
+2025-11-19 01:07:24,859 - chromadb.telemetry.product.posthog - ERROR - Failed to send telemetry event ClientStartEvent: capture() takes 1 positional argument but 3 were given
+2025-11-19 01:07:24,861 - chromadb.telemetry.product.posthog - ERROR - Failed to send telemetry event ClientCreateCollectionEvent: capture() takes 1 positional argument but 3 were given
+2025-11-19 01:07:24,861 - bizgenie - INFO - VectorStore initialized successfully
+2025-11-19 01:07:25,136 - bizgenie - INFO - Initializing ChromaDB at /app/chroma_db
+2025-11-19 01:07:25,137 - chromadb.telemetry.product.posthog - ERROR - Failed to send telemetry event ClientStartEvent: capture() takes 1 positional argument but 3 were given
+2025-11-19 01:07:25,138 - chromadb.telemetry.product.posthog - ERROR - Failed to send telemetry event ClientCreateCollectionEvent: capture() takes 1 positional argument but 3 were given
+2025-11-19 01:07:25,138 - bizgenie - INFO - VectorStore initialized successfully
+2025-11-19 01:07:25,138 - bizgenie - INFO - Initializing LLM Service with Claude
+2025-11-19 01:07:25,163 - bizgenie - INFO - LLM Service initialized with model: claude-sonnet-4-5-20250929
+2025-11-19 01:07:25,163 - bizgenie - INFO - Initializing LLM Evaluator
+2025-11-19 01:07:25,168 - bizgenie - INFO - LLM Evaluator initialized
+2025-11-19 01:07:25,172 - bizgenie - INFO - Initializing ChromaDB at /app/chroma_db
+2025-11-19 01:07:25,173 - chromadb.telemetry.product.posthog - ERROR - Failed to send telemetry event ClientStartEvent: capture() takes 1 positional argument but 3 were given
+2025-11-19 01:07:25,173 - chromadb.telemetry.product.posthog - ERROR - Failed to send telemetry event ClientCreateCollectionEvent: capture() takes 1 positional argument but 3 were given
+2025-11-19 01:07:25,173 - bizgenie - INFO - VectorStore initialized successfully
+2025-11-19 01:07:25,174 - bizgenie - INFO - Initializing LLM Service with Claude
+2025-11-19 01:07:25,179 - bizgenie - INFO - LLM Service initialized with model: claude-sonnet-4-5-20250929
+2025-11-19 01:07:25,180 - bizgenie - INFO - ==================================================
+2025-11-19 01:07:25,180 - bizgenie - INFO - BizGenie AI Chatbot Starting Up
+2025-11-19 01:07:25,180 - bizgenie - INFO - ==================================================
+2025-11-19 01:07:25,180 - bizgenie - INFO - Initializing services...
+2025-11-19 01:07:52,236 - bizgenie - INFO - Health check requested
+2025-11-19 01:07:55,186 - httpx - INFO - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-11-19 01:07:55,262 - bizgenie - INFO - Health check: healthy (VectorDB: healthy, LLM: healthy)
+2025-11-19 01:08:25,897 - bizgenie - INFO - Received document upload request: vireshduvvuri_senior-ai-engineer_2025-11-11.pdf
+2025-11-19 01:08:25,898 - bizgenie - INFO - File saved to /app/uploads/vireshduvvuri_senior-ai-engineer_2025-11-11.pdf
+2025-11-19 01:08:25,898 - bizgenie - INFO - Processing document /app/uploads/vireshduvvuri_senior-ai-engineer_2025-11-11.pdf with ID cab007a8-bb9e-4bf3-aedd-baedbe169a5f
+2025-11-19 01:08:25,898 - bizgenie - INFO - Extracting text from /app/uploads/vireshduvvuri_senior-ai-engineer_2025-11-11.pdf (format: .pdf)
+2025-11-19 01:08:25,932 - bizgenie - INFO - Extracted 7095 characters from document
+2025-11-19 01:08:25,932 - bizgenie - INFO - Starting semantic chunking for document cab007a8-bb9e-4bf3-aedd-baedbe169a5f
+2025-11-19 01:08:25,933 - bizgenie - INFO - Created 2 chunks for document cab007a8-bb9e-4bf3-aedd-baedbe169a5f
+2025-11-19 01:08:25,933 - bizgenie - INFO - Document processing complete: 2 chunks created
+2025-11-19 01:08:25,933 - bizgenie - INFO - Adding 2 chunks to vector store
+2025-11-19 01:08:30,346 - chromadb.telemetry.product.posthog - ERROR - Failed to send telemetry event CollectionAddEvent: capture() takes 1 positional argument but 3 were given
+2025-11-19 01:08:30,346 - bizgenie - INFO - Successfully added 2 chunks to vector store
+2025-11-19 01:08:30,346 - bizgenie - INFO - Document cab007a8-bb9e-4bf3-aedd-baedbe169a5f processed successfully: 2 chunks
+2025-11-19 01:08:45,346 - bizgenie - INFO - Received query: 'tell me about this document '
+2025-11-19 01:08:45,346 - bizgenie - INFO - Step 1: Retrieving relevant chunks from vector database
+2025-11-19 01:08:45,346 - bizgenie - INFO - Querying vector store: 'tell me about this document ...' (top 5 results)
+2025-11-19 01:08:45,373 - chromadb.segment.impl.vector.local_persistent_hnsw - WARNING - Number of requested results 5 is greater than number of elements in index 2, updating n_results = 2
+2025-11-19 01:08:45,376 - chromadb.telemetry.product.posthog - ERROR - Failed to send telemetry event CollectionQueryEvent: capture() takes 1 positional argument but 3 were given
+2025-11-19 01:08:45,376 - bizgenie - INFO - Retrieved 2 chunks from vector store
+2025-11-19 01:08:45,376 - bizgenie - INFO - Retrieved 2 relevant chunks
+2025-11-19 01:08:45,376 - bizgenie - INFO - Step 2: Generating answer with Claude LLM
+2025-11-19 01:08:45,376 - bizgenie - INFO - Generating answer for query: 'tell me about this document ...'
+2025-11-19 01:08:45,376 - bizgenie - INFO - Using 2 retrieved chunks as context
+2025-11-19 01:08:52,578 - httpx - INFO - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-11-19 01:08:52,580 - bizgenie - INFO - Generated answer (1411 characters)
+2025-11-19 01:08:52,580 - bizgenie - INFO - Answer generated: 1411 characters
+2025-11-19 01:08:52,580 - bizgenie - INFO - Step 3: Evaluating answer quality with LLM-as-a-judge
+2025-11-19 01:08:52,580 - bizgenie - INFO - Evaluating answer for query: 'tell me about this document ...'
+2025-11-19 01:09:06,633 - httpx - INFO - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-11-19 01:09:06,638 - bizgenie - INFO - Evaluation complete - Score: 0.45, Passed: False
+2025-11-19 01:09:06,638 - bizgenie - INFO - Evaluation complete - Score: 0.45, Passed: False
+2025-11-19 01:09:06,639 - bizgenie - INFO - Query processed successfully for conversation 5397b571-b546-42aa-9aa8-89e230b52f13
+2025-11-19 01:23:44,311 - bizgenie - INFO - BizGenie AI Chatbot Shutting Down
+2025-11-19 01:23:46,073 - bizgenie - INFO - Configuration loaded successfully
+2025-11-19 01:23:46,473 - bizgenie - INFO - DocumentProcessor initialized
+2025-11-19 01:23:46,473 - bizgenie - INFO - Initializing ChromaDB at /app/chroma_db
+2025-11-19 01:23:46,719 - chromadb.telemetry.product.posthog - ERROR - Failed to send telemetry event ClientStartEvent: capture() takes 1 positional argument but 3 were given
+2025-11-19 01:23:46,720 - chromadb.telemetry.product.posthog - ERROR - Failed to send telemetry event ClientCreateCollectionEvent: capture() takes 1 positional argument but 3 were given
+2025-11-19 01:23:46,720 - bizgenie - INFO - VectorStore initialized successfully
+2025-11-19 01:23:47,014 - bizgenie - INFO - Initializing ChromaDB at /app/chroma_db
+2025-11-19 01:23:47,015 - chromadb.telemetry.product.posthog - ERROR - Failed to send telemetry event ClientStartEvent: capture() takes 1 positional argument but 3 were given
+2025-11-19 01:23:47,016 - chromadb.telemetry.product.posthog - ERROR - Failed to send telemetry event ClientCreateCollectionEvent: capture() takes 1 positional argument but 3 were given
+2025-11-19 01:23:47,016 - bizgenie - INFO - VectorStore initialized successfully
+2025-11-19 01:23:47,016 - bizgenie - INFO - Initializing LLM Service with Claude
+2025-11-19 01:23:47,040 - bizgenie - INFO - LLM Service initialized with model: claude-sonnet-4-5-20250929
+2025-11-19 01:23:47,040 - bizgenie - INFO - Initializing LLM Evaluator
+2025-11-19 01:23:47,045 - bizgenie - INFO - LLM Evaluator initialized
+2025-11-19 01:23:47,049 - bizgenie - INFO - Initializing ChromaDB at /app/chroma_db
+2025-11-19 01:23:47,050 - chromadb.telemetry.product.posthog - ERROR - Failed to send telemetry event ClientStartEvent: capture() takes 1 positional argument but 3 were given
+2025-11-19 01:23:47,050 - chromadb.telemetry.product.posthog - ERROR - Failed to send telemetry event ClientCreateCollectionEvent: capture() takes 1 positional argument but 3 were given
+2025-11-19 01:23:47,050 - bizgenie - INFO - VectorStore initialized successfully
+2025-11-19 01:23:47,050 - bizgenie - INFO - Initializing LLM Service with Claude
+2025-11-19 01:23:47,055 - bizgenie - INFO - LLM Service initialized with model: claude-sonnet-4-5-20250929
+2025-11-19 01:23:47,056 - bizgenie - INFO - ==================================================
+2025-11-19 01:23:47,056 - bizgenie - INFO - BizGenie AI Chatbot Starting Up
+2025-11-19 01:23:47,056 - bizgenie - INFO - ==================================================
+2025-11-19 01:23:47,056 - bizgenie - INFO - Initializing services...
+2025-11-19 01:26:38,969 - bizgenie - INFO - Received document upload request: vireshduvvuri_senior-ai-engineer_2025-11-11.pdf
+2025-11-19 01:26:38,978 - bizgenie - INFO - File saved to /app/uploads/vireshduvvuri_senior-ai-engineer_2025-11-11.pdf
+2025-11-19 01:26:38,978 - bizgenie - INFO - Processing document /app/uploads/vireshduvvuri_senior-ai-engineer_2025-11-11.pdf with ID cde0d41d-bc63-4648-85cc-12e2fa51d800
+2025-11-19 01:26:38,978 - bizgenie - INFO - Extracting text from /app/uploads/vireshduvvuri_senior-ai-engineer_2025-11-11.pdf (format: .pdf)
+2025-11-19 01:26:39,062 - bizgenie - INFO - Extracted 7095 characters from document
+2025-11-19 01:26:39,062 - bizgenie - INFO - Starting semantic chunking for document cde0d41d-bc63-4648-85cc-12e2fa51d800
+2025-11-19 01:26:39,063 - bizgenie - INFO - Created 2 chunks for document cde0d41d-bc63-4648-85cc-12e2fa51d800
+2025-11-19 01:26:39,063 - bizgenie - INFO - Document processing complete: 2 chunks created
+2025-11-19 01:26:39,063 - bizgenie - INFO - Adding 2 chunks to vector store
+2025-11-19 01:26:43,815 - chromadb.telemetry.product.posthog - ERROR - Failed to send telemetry event CollectionAddEvent: capture() takes 1 positional argument but 3 were given
+2025-11-19 01:26:43,815 - bizgenie - INFO - Successfully added 2 chunks to vector store
+2025-11-19 01:26:43,815 - bizgenie - INFO - Document cde0d41d-bc63-4648-85cc-12e2fa51d800 processed successfully: 2 chunks
+2025-11-19 01:27:02,443 - bizgenie - INFO - Received query: 'what is document about and give me the key hilightes'
+2025-11-19 01:27:02,443 - bizgenie - INFO - Step 1: Retrieving relevant chunks from vector database
+2025-11-19 01:27:02,443 - bizgenie - INFO - Querying vector store: 'what is document about and give me the key hilightes...' (top 5 results)
+2025-11-19 01:27:02,459 - chromadb.segment.impl.vector.local_persistent_hnsw - WARNING - Number of requested results 5 is greater than number of elements in index 4, updating n_results = 4
+2025-11-19 01:27:02,461 - chromadb.telemetry.product.posthog - ERROR - Failed to send telemetry event CollectionQueryEvent: capture() takes 1 positional argument but 3 were given
+2025-11-19 01:27:02,461 - bizgenie - INFO - Retrieved 4 chunks from vector store
+2025-11-19 01:27:02,461 - bizgenie - INFO - Retrieved 4 relevant chunks
+2025-11-19 01:27:02,461 - bizgenie - INFO - Step 2: Generating answer with Claude LLM
+2025-11-19 01:27:02,461 - bizgenie - INFO - Generating answer for query: 'what is document about and give me the key hilightes...'
+2025-11-19 01:27:02,461 - bizgenie - INFO - Using 4 retrieved chunks as context
+2025-11-19 01:27:11,269 - httpx - INFO - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-11-19 01:27:11,294 - bizgenie - INFO - Generated answer (1649 characters)
+2025-11-19 01:27:11,294 - bizgenie - INFO - Answer generated: 1649 characters
+2025-11-19 01:27:11,294 - bizgenie - INFO - Step 3: Evaluating answer quality with LLM-as-a-judge
+2025-11-19 01:27:11,294 - bizgenie - INFO - Evaluating answer for query: 'what is document about and give me the key hilightes...'
+2025-11-19 01:27:23,241 - httpx - INFO - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-11-19 01:27:23,242 - bizgenie - INFO - Evaluation complete - Score: 0.45, Passed: False
+2025-11-19 01:27:23,242 - bizgenie - INFO - Evaluation complete - Score: 0.45, Passed: False
+2025-11-19 01:27:23,243 - bizgenie - INFO - Query processed successfully for conversation c9e7924b-b364-4864-80d7-81d1075ae5c7
+2025-11-19 01:33:57,985 - bizgenie - INFO - BizGenie AI Chatbot Shutting Down
+2025-11-19 01:35:04,808 - bizgenie - INFO - Configuration loaded successfully
+2025-11-19 01:35:05,156 - bizgenie - INFO - DocumentProcessor initialized
+2025-11-19 01:35:05,157 - bizgenie - INFO - Initializing ChromaDB at /app/chroma_db
+2025-11-19 01:35:05,372 - chromadb.telemetry.product.posthog - ERROR - Failed to send telemetry event ClientStartEvent: capture() takes 1 positional argument but 3 were given
+2025-11-19 01:35:05,373 - chromadb.telemetry.product.posthog - ERROR - Failed to send telemetry event ClientCreateCollectionEvent: capture() takes 1 positional argument but 3 were given
+2025-11-19 01:35:05,373 - bizgenie - INFO - VectorStore initialized successfully
+2025-11-19 01:35:05,588 - bizgenie - INFO - Initializing ChromaDB at /app/chroma_db
+2025-11-19 01:35:05,589 - chromadb.telemetry.product.posthog - ERROR - Failed to send telemetry event ClientStartEvent: capture() takes 1 positional argument but 3 were given
+2025-11-19 01:35:05,590 - chromadb.telemetry.product.posthog - ERROR - Failed to send telemetry event ClientCreateCollectionEvent: capture() takes 1 positional argument but 3 were given
+2025-11-19 01:35:05,590 - bizgenie - INFO - VectorStore initialized successfully
+2025-11-19 01:35:05,590 - bizgenie - INFO - Initializing LLM Service with Claude
+2025-11-19 01:35:05,608 - bizgenie - INFO - LLM Service initialized with model: claude-sonnet-4-5-20250929
+2025-11-19 01:35:05,608 - bizgenie - INFO - Initializing LLM Evaluator
+2025-11-19 01:35:05,614 - bizgenie - INFO - LLM Evaluator initialized
+2025-11-19 01:35:05,617 - bizgenie - INFO - Initializing ChromaDB at /app/chroma_db
+2025-11-19 01:35:05,619 - chromadb.telemetry.product.posthog - ERROR - Failed to send telemetry event ClientStartEvent: capture() takes 1 positional argument but 3 were given
+2025-11-19 01:35:05,619 - chromadb.telemetry.product.posthog - ERROR - Failed to send telemetry event ClientCreateCollectionEvent: capture() takes 1 positional argument but 3 were given
+2025-11-19 01:35:05,619 - bizgenie - INFO - VectorStore initialized successfully
+2025-11-19 01:35:05,619 - bizgenie - INFO - Initializing LLM Service with Claude
+2025-11-19 01:35:05,625 - bizgenie - INFO - LLM Service initialized with model: claude-sonnet-4-5-20250929
+2025-11-19 01:35:05,626 - bizgenie - INFO - ==================================================
+2025-11-19 01:35:05,626 - bizgenie - INFO - BizGenie AI Chatbot Starting Up
+2025-11-19 01:35:05,626 - bizgenie - INFO - ==================================================
+2025-11-19 01:35:05,626 - bizgenie - INFO - Initializing services...
+2025-11-19 01:36:28,752 - bizgenie - INFO - Received document upload request: vireshduvvuri_senior-ai-engineer_2025-11-11.pdf
+2025-11-19 01:36:28,753 - bizgenie - INFO - File saved to /app/uploads/vireshduvvuri_senior-ai-engineer_2025-11-11.pdf
+2025-11-19 01:36:28,753 - bizgenie - INFO - Processing document /app/uploads/vireshduvvuri_senior-ai-engineer_2025-11-11.pdf with ID 15f729f6-d9ee-4110-87b0-8a26db27c1c3
+2025-11-19 01:36:28,753 - bizgenie - INFO - Extracting text from /app/uploads/vireshduvvuri_senior-ai-engineer_2025-11-11.pdf (format: .pdf)
+2025-11-19 01:36:28,829 - bizgenie - INFO - Extracted 7095 characters from document
+2025-11-19 01:36:28,829 - bizgenie - INFO - Starting semantic chunking for document 15f729f6-d9ee-4110-87b0-8a26db27c1c3
+2025-11-19 01:36:28,829 - bizgenie - INFO - Created 2 chunks for document 15f729f6-d9ee-4110-87b0-8a26db27c1c3
+2025-11-19 01:36:28,829 - bizgenie - INFO - Document processing complete: 2 chunks created
+2025-11-19 01:36:28,830 - bizgenie - INFO - Adding 2 chunks to vector store
+2025-11-19 01:36:33,127 - chromadb.telemetry.product.posthog - ERROR - Failed to send telemetry event CollectionAddEvent: capture() takes 1 positional argument but 3 were given
+2025-11-19 01:36:33,127 - bizgenie - INFO - Successfully added 2 chunks to vector store
+2025-11-19 01:36:33,127 - bizgenie - INFO - Document 15f729f6-d9ee-4110-87b0-8a26db27c1c3 processed successfully: 2 chunks
+2025-11-19 01:37:06,208 - bizgenie - INFO - Received query: 'tell me about this document, what are some of its key hilights'
+2025-11-19 01:37:06,209 - bizgenie - INFO - Step 1: Retrieving relevant chunks from vector database
+2025-11-19 01:37:06,209 - bizgenie - INFO - Querying vector store: 'tell me about this document, what are some of its key hilights...' (top 5 results)
+2025-11-19 01:37:06,227 - chromadb.telemetry.product.posthog - ERROR - Failed to send telemetry event CollectionQueryEvent: capture() takes 1 positional argument but 3 were given
+2025-11-19 01:37:06,227 - bizgenie - INFO - Retrieved 5 chunks from vector store
+2025-11-19 01:37:06,227 - bizgenie - INFO - Retrieved 5 relevant chunks
+2025-11-19 01:37:06,227 - bizgenie - INFO - Step 2: Generating answer with Claude LLM
+2025-11-19 01:37:06,227 - bizgenie - INFO - Generating answer for query: 'tell me about this document, what are some of its key hilights...'
+2025-11-19 01:37:06,227 - bizgenie - INFO - Using 5 retrieved chunks as context
+2025-11-19 01:37:15,034 - httpx - INFO - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-11-19 01:37:15,057 - bizgenie - INFO - Generated answer (1720 characters)
+2025-11-19 01:37:15,057 - bizgenie - INFO - Answer generated: 1720 characters
+2025-11-19 01:37:15,057 - bizgenie - INFO - Step 3: Evaluating answer quality with LLM-as-a-judge
+2025-11-19 01:37:15,057 - bizgenie - INFO - Evaluating answer for query: 'tell me about this document, what are some of its key hilights...'
+2025-11-19 01:37:26,603 - httpx - INFO - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-11-19 01:37:26,604 - bizgenie - INFO - Evaluation complete - Score: 0.3, Passed: False
+2025-11-19 01:37:26,604 - bizgenie - INFO - Evaluation complete - Score: 0.3, Passed: False
+2025-11-19 01:37:26,605 - bizgenie - INFO - Query processed successfully for conversation 3c4b27a7-1ba7-4d5e-a5e7-a30a5c5e07a5
+2025-11-19 01:44:29,640 - bizgenie - INFO - Received document upload request: vireshduvvuri_senior-ai-engineer_2025-11-11.pdf
+2025-11-19 01:44:29,641 - bizgenie - INFO - File saved to /app/uploads/vireshduvvuri_senior-ai-engineer_2025-11-11.pdf
+2025-11-19 01:44:29,641 - bizgenie - INFO - Processing document /app/uploads/vireshduvvuri_senior-ai-engineer_2025-11-11.pdf with ID b15e48af-11b8-46fa-b925-ee5806311f10
+2025-11-19 01:44:29,641 - bizgenie - INFO - Extracting text from /app/uploads/vireshduvvuri_senior-ai-engineer_2025-11-11.pdf (format: .pdf)
+2025-11-19 01:44:29,678 - bizgenie - INFO - Extracted 7095 characters from document
+2025-11-19 01:44:29,678 - bizgenie - INFO - Starting semantic chunking for document b15e48af-11b8-46fa-b925-ee5806311f10
+2025-11-19 01:44:29,678 - bizgenie - INFO - Created 2 chunks for document b15e48af-11b8-46fa-b925-ee5806311f10
+2025-11-19 01:44:29,678 - bizgenie - INFO - Document processing complete: 2 chunks created
+2025-11-19 01:44:29,678 - bizgenie - INFO - Adding 2 chunks to vector store
+2025-11-19 01:44:29,755 - bizgenie - INFO - Successfully added 2 chunks to vector store
+2025-11-19 01:44:29,755 - bizgenie - INFO - Document b15e48af-11b8-46fa-b925-ee5806311f10 processed successfully: 2 chunks
+2025-11-19 01:45:57,271 - bizgenie - INFO - Received document upload request: vireshduvvuri_backend-engineer_2025-11-11-2025-11-11.pdf
+2025-11-19 01:45:57,272 - bizgenie - INFO - File saved to /app/uploads/vireshduvvuri_backend-engineer_2025-11-11-2025-11-11.pdf
+2025-11-19 01:45:57,272 - bizgenie - INFO - Processing document /app/uploads/vireshduvvuri_backend-engineer_2025-11-11-2025-11-11.pdf with ID 8a5c610c-a690-403e-80eb-8db0019d4046
+2025-11-19 01:45:57,272 - bizgenie - INFO - Extracting text from /app/uploads/vireshduvvuri_backend-engineer_2025-11-11-2025-11-11.pdf (format: .pdf)
+2025-11-19 01:45:57,299 - bizgenie - INFO - Extracted 6366 characters from document
+2025-11-19 01:45:57,299 - bizgenie - INFO - Starting semantic chunking for document 8a5c610c-a690-403e-80eb-8db0019d4046
+2025-11-19 01:45:57,299 - bizgenie - INFO - Created 2 chunks for document 8a5c610c-a690-403e-80eb-8db0019d4046
+2025-11-19 01:45:57,299 - bizgenie - INFO - Document processing complete: 2 chunks created
+2025-11-19 01:45:57,300 - bizgenie - INFO - Adding 2 chunks to vector store
+2025-11-19 01:45:57,369 - bizgenie - INFO - Successfully added 2 chunks to vector store
+2025-11-19 01:45:57,369 - bizgenie - INFO - Document 8a5c610c-a690-403e-80eb-8db0019d4046 processed successfully: 2 chunks
+2025-11-19 01:46:24,489 - bizgenie - INFO - Received query: 'what is this document about, give me some of its key hilights '
+2025-11-19 01:46:24,489 - bizgenie - INFO - Step 1: Retrieving relevant chunks from vector database
+2025-11-19 01:46:24,489 - bizgenie - INFO - Querying vector store: 'what is this document about, give me some of its key hilights ...' (top 5 results)
+2025-11-19 01:46:24,509 - bizgenie - INFO - Retrieved 5 chunks from vector store
+2025-11-19 01:46:24,509 - bizgenie - INFO - Retrieved 5 relevant chunks
+2025-11-19 01:46:24,509 - bizgenie - INFO - Step 2: Generating answer with Claude LLM
+2025-11-19 01:46:24,510 - bizgenie - INFO - Generating answer for query: 'what is this document about, give me some of its key hilights ...'
+2025-11-19 01:46:24,510 - bizgenie - INFO - Using 5 retrieved chunks as context
+2025-11-19 01:46:32,098 - httpx - INFO - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-11-19 01:46:32,100 - bizgenie - INFO - Generated answer (1412 characters)
+2025-11-19 01:46:32,100 - bizgenie - INFO - Answer generated: 1412 characters
+2025-11-19 01:46:32,100 - bizgenie - INFO - Step 3: Evaluating answer quality with LLM-as-a-judge
+2025-11-19 01:46:32,100 - bizgenie - INFO - Evaluating answer for query: 'what is this document about, give me some of its key hilights ...'
+2025-11-19 01:46:43,391 - httpx - INFO - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-11-19 01:46:43,392 - bizgenie - INFO - Evaluation complete - Score: 0.65, Passed: False
+2025-11-19 01:46:43,392 - bizgenie - INFO - Evaluation complete - Score: 0.65, Passed: False
+2025-11-19 01:46:43,392 - bizgenie - INFO - Query processed successfully for conversation a704003e-7fa4-49b0-aca6-7b90724d532c
+2025-11-19 02:10:42,324 - bizgenie - INFO - BizGenie AI Chatbot Shutting Down
+2025-11-19 02:10:59,914 - bizgenie - INFO - Configuration loaded successfully
+2025-11-19 02:11:00,313 - bizgenie - INFO - DocumentProcessor initialized
+2025-11-19 02:11:00,313 - bizgenie - INFO - Initializing ChromaDB at /app/chroma_db
+2025-11-19 02:11:00,556 - chromadb.telemetry.product.posthog - ERROR - Failed to send telemetry event ClientStartEvent: capture() takes 1 positional argument but 3 were given
+2025-11-19 02:11:00,558 - chromadb.telemetry.product.posthog - ERROR - Failed to send telemetry event ClientCreateCollectionEvent: capture() takes 1 positional argument but 3 were given
+2025-11-19 02:11:00,558 - bizgenie - INFO - VectorStore initialized successfully
+2025-11-19 02:11:00,827 - bizgenie - INFO - Initializing ChromaDB at /app/chroma_db
+2025-11-19 02:11:00,828 - chromadb.telemetry.product.posthog - ERROR - Failed to send telemetry event ClientStartEvent: capture() takes 1 positional argument but 3 were given
+2025-11-19 02:11:00,829 - chromadb.telemetry.product.posthog - ERROR - Failed to send telemetry event ClientCreateCollectionEvent: capture() takes 1 positional argument but 3 were given
+2025-11-19 02:11:00,829 - bizgenie - INFO - VectorStore initialized successfully
+2025-11-19 02:11:00,829 - bizgenie - INFO - Initializing LLM Service with Claude
+2025-11-19 02:11:00,854 - bizgenie - INFO - LLM Service initialized with model: claude-sonnet-4-5-20250929
+2025-11-19 02:11:00,854 - bizgenie - INFO - Initializing LLM Evaluator
+2025-11-19 02:11:00,859 - bizgenie - INFO - LLM Evaluator initialized
+2025-11-19 02:11:00,862 - bizgenie - INFO - Initializing ChromaDB at /app/chroma_db
+2025-11-19 02:11:00,864 - chromadb.telemetry.product.posthog - ERROR - Failed to send telemetry event ClientStartEvent: capture() takes 1 positional argument but 3 were given
+2025-11-19 02:11:00,864 - chromadb.telemetry.product.posthog - ERROR - Failed to send telemetry event ClientCreateCollectionEvent: capture() takes 1 positional argument but 3 were given
+2025-11-19 02:11:00,864 - bizgenie - INFO - VectorStore initialized successfully
+2025-11-19 02:11:00,864 - bizgenie - INFO - Initializing LLM Service with Claude
+2025-11-19 02:11:00,870 - bizgenie - INFO - LLM Service initialized with model: claude-sonnet-4-5-20250929
+2025-11-19 02:11:00,871 - bizgenie - INFO - ==================================================
+2025-11-19 02:11:00,871 - bizgenie - INFO - BizGenie AI Chatbot Starting Up
+2025-11-19 02:11:00,871 - bizgenie - INFO - ==================================================
+2025-11-19 02:11:00,871 - bizgenie - INFO - Initializing services...
+2025-11-19 02:11:53,387 - bizgenie - INFO - Received document upload request: vireshduvvuri_backend-engineer_2025-11-11-2025-11-11.pdf
+2025-11-19 02:11:53,387 - bizgenie - INFO - File saved to /app/uploads/vireshduvvuri_backend-engineer_2025-11-11-2025-11-11.pdf
+2025-11-19 02:11:53,388 - bizgenie - INFO - Processing document /app/uploads/vireshduvvuri_backend-engineer_2025-11-11-2025-11-11.pdf with ID e94de91d-0e4f-44d5-9c75-e8a86a2e0626
+2025-11-19 02:11:53,388 - bizgenie - INFO - Extracting text from /app/uploads/vireshduvvuri_backend-engineer_2025-11-11-2025-11-11.pdf (format: .pdf)
+2025-11-19 02:11:53,471 - bizgenie - INFO - Extracted 6366 characters from document
+2025-11-19 02:11:53,471 - bizgenie - INFO - Starting semantic chunking for document e94de91d-0e4f-44d5-9c75-e8a86a2e0626
+2025-11-19 02:11:53,472 - bizgenie - INFO - Created 2 chunks for document e94de91d-0e4f-44d5-9c75-e8a86a2e0626
+2025-11-19 02:11:53,472 - bizgenie - INFO - Document processing complete: 2 chunks created
+2025-11-19 02:11:53,472 - bizgenie - INFO - Adding 2 chunks to vector store
+2025-11-19 02:11:57,689 - chromadb.telemetry.product.posthog - ERROR - Failed to send telemetry event CollectionAddEvent: capture() takes 1 positional argument but 3 were given
+2025-11-19 02:11:57,689 - bizgenie - INFO - Successfully added 2 chunks to vector store
+2025-11-19 02:11:57,689 - bizgenie - INFO - Document e94de91d-0e4f-44d5-9c75-e8a86a2e0626 processed successfully: 2 chunks
+2025-11-19 02:12:26,786 - bizgenie - INFO - [96465743-4c20-4287-9472-3472c698b6fb] Received query: 'what is this document about?  give me some of its key hilights '
+2025-11-19 02:12:26,786 - bizgenie - INFO - [96465743-4c20-4287-9472-3472c698b6fb] Step 1: Retrieving relevant chunks from vector database
+2025-11-19 02:12:26,786 - bizgenie - INFO - Querying vector store: 'what is this document about?  give me some of its key hilights ...' (top 5 results)
+2025-11-19 02:12:26,812 - chromadb.telemetry.product.posthog - ERROR - Failed to send telemetry event CollectionQueryEvent: capture() takes 1 positional argument but 3 were given
+2025-11-19 02:12:26,812 - bizgenie - INFO - Retrieved 5 chunks from vector store in 0.026s
+2025-11-19 02:12:26,812 - bizgenie - INFO - Average relevance score: 0.101
+2025-11-19 02:12:26,812 - bizgenie - INFO - [96465743-4c20-4287-9472-3472c698b6fb] Retrieved 5 relevant chunks
+2025-11-19 02:12:26,812 - bizgenie - INFO - [96465743-4c20-4287-9472-3472c698b6fb] Step 2.1: Generating answer (attempt 1/2)
+2025-11-19 02:12:26,812 - bizgenie - INFO - Generating answer for query: 'what is this document about?  give me some of its key hilights ...'
+2025-11-19 02:12:26,812 - bizgenie - INFO - Using 5 retrieved chunks as context
+2025-11-19 02:12:46,721 - httpx - INFO - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-11-19 02:12:46,754 - bizgenie - INFO - Generated answer in 19.94s - 1421 characters, ~3418 input tokens, ~354 output tokens
+2025-11-19 02:12:46,754 - bizgenie - INFO - [96465743-4c20-4287-9472-3472c698b6fb] Initial answer generated: 1421 characters
+2025-11-19 02:12:46,754 - bizgenie - INFO - [96465743-4c20-4287-9472-3472c698b6fb] Step 3.1: Evaluating answer quality
+2025-11-19 02:12:46,754 - bizgenie - INFO - Evaluating answer for query: 'what is this document about?  give me some of its key hilights ...'
+2025-11-19 02:13:02,075 - httpx - INFO - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-11-19 02:13:02,076 - bizgenie - INFO - Evaluation complete in 15.32s - Score: 0.30, Passed: False, ~1329 input tokens, ~479 output tokens
+2025-11-19 02:13:02,076 - bizgenie - INFO - [96465743-4c20-4287-9472-3472c698b6fb] Attempt 1 - Score: 0.30, Passed: False, Reasoning: The answer demonstrates serious issues with fabrication and inappropriate use of context. While it c...
+2025-11-19 02:13:02,076 - bizgenie - INFO - [96465743-4c20-4287-9472-3472c698b6fb] Step 2.2: Generating answer (attempt 2/2)
+2025-11-19 02:13:02,076 - bizgenie - INFO - [96465743-4c20-4287-9472-3472c698b6fb] Regenerating based on feedback from attempt 1
+2025-11-19 02:13:02,076 - bizgenie - INFO - Regenerating answer based on feedback for query: 'what is this document about?  give me some of its key hilights ...'
+2025-11-19 02:13:06,603 - httpx - INFO - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 529 "
+2025-11-19 02:13:06,603 - anthropic._base_client - INFO - Retrying request to /v1/messages in 0.464186 seconds
+2025-11-19 02:13:10,472 - httpx - INFO - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 529 "
+2025-11-19 02:13:10,473 - anthropic._base_client - INFO - Retrying request to /v1/messages in 0.944644 seconds
+2025-11-19 02:13:18,333 - httpx - INFO - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 529 "
+2025-11-19 02:13:18,342 - bizgenie - ERROR - Error regenerating answer with Claude: Error code: 529 - {'type': 'error', 'error': {'type': 'overloaded_error', 'message': 'Overloaded'}, 'request_id': None}
+2025-11-19 02:13:18,342 - bizgenie - ERROR - [96465743-4c20-4287-9472-3472c698b6fb] Error processing query: Error code: 529 - {'type': 'error', 'error': {'type': 'overloaded_error', 'message': 'Overloaded'}, 'request_id': None}
+Traceback (most recent call last):
+  File "/app/app/routes/chat.py", line 75, in query_document
+    answer = llm_service.regenerate_answer(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/app/app/services/llm_service.py", line 130, in regenerate_answer
+    message = self.client.messages.create(
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/site-packages/anthropic/_utils/_utils.py", line 282, in wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/site-packages/anthropic/resources/messages/messages.py", line 930, in create
+    return self._post(
+           ^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/site-packages/anthropic/_base_client.py", line 1326, in post
+    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))
+                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/site-packages/anthropic/_base_client.py", line 1114, in request
+    raise self._make_status_error_from_response(err.response) from None
+anthropic._exceptions.OverloadedError: Error code: 529 - {'type': 'error', 'error': {'type': 'overloaded_error', 'message': 'Overloaded'}, 'request_id': None}
+2025-11-19 02:16:17,759 - bizgenie - INFO - BizGenie AI Chatbot Shutting Down
+2025-11-19 02:16:22,319 - bizgenie - INFO - Configuration loaded successfully
+2025-11-19 02:16:22,644 - bizgenie - INFO - DocumentProcessor initialized
+2025-11-19 02:16:22,644 - bizgenie - INFO - Initializing ChromaDB at /app/chroma_db
+2025-11-19 02:16:22,847 - chromadb.telemetry.product.posthog - ERROR - Failed to send telemetry event ClientStartEvent: capture() takes 1 positional argument but 3 were given
+2025-11-19 02:16:22,848 - chromadb.telemetry.product.posthog - ERROR - Failed to send telemetry event ClientCreateCollectionEvent: capture() takes 1 positional argument but 3 were given
+2025-11-19 02:16:22,849 - bizgenie - INFO - VectorStore initialized successfully
+2025-11-19 02:16:23,964 - bizgenie - INFO - Configuration loaded successfully
+2025-11-19 02:16:24,176 - bizgenie - INFO - DocumentProcessor initialized
+2025-11-19 02:16:24,176 - bizgenie - INFO - Initializing ChromaDB at /app/chroma_db
+2025-11-19 02:16:24,328 - chromadb.telemetry.product.posthog - ERROR - Failed to send telemetry event ClientStartEvent: capture() takes 1 positional argument but 3 were given
+2025-11-19 02:16:24,329 - chromadb.telemetry.product.posthog - ERROR - Failed to send telemetry event ClientCreateCollectionEvent: capture() takes 1 positional argument but 3 were given
+2025-11-19 02:16:24,329 - bizgenie - INFO - VectorStore initialized successfully
+2025-11-19 02:16:25,445 - bizgenie - INFO - Configuration loaded successfully
+2025-11-19 02:16:25,659 - bizgenie - INFO - DocumentProcessor initialized
+2025-11-19 02:16:25,660 - bizgenie - INFO - Initializing ChromaDB at /app/chroma_db
+2025-11-19 02:16:25,814 - chromadb.telemetry.product.posthog - ERROR - Failed to send telemetry event ClientStartEvent: capture() takes 1 positional argument but 3 were given
+2025-11-19 02:16:25,815 - chromadb.telemetry.product.posthog - ERROR - Failed to send telemetry event ClientCreateCollectionEvent: capture() takes 1 positional argument but 3 were given
+2025-11-19 02:16:25,815 - bizgenie - INFO - VectorStore initialized successfully
+2025-11-19 02:16:27,131 - bizgenie - INFO - Configuration loaded successfully
+2025-11-19 02:16:27,341 - bizgenie - INFO - DocumentProcessor initialized
+2025-11-19 02:16:27,341 - bizgenie - INFO - Initializing ChromaDB at /app/chroma_db
+2025-11-19 02:16:27,494 - chromadb.telemetry.product.posthog - ERROR - Failed to send telemetry event ClientStartEvent: capture() takes 1 positional argument but 3 were given
+2025-11-19 02:16:27,495 - chromadb.telemetry.product.posthog - ERROR - Failed to send telemetry event ClientCreateCollectionEvent: capture() takes 1 positional argument but 3 were given
+2025-11-19 02:16:27,495 - bizgenie - INFO - VectorStore initialized successfully
+2025-11-19 02:16:29,204 - bizgenie - INFO - Configuration loaded successfully
+2025-11-19 02:16:29,419 - bizgenie - INFO - DocumentProcessor initialized
+2025-11-19 02:16:29,419 - bizgenie - INFO - Initializing ChromaDB at /app/chroma_db
+2025-11-19 02:16:29,575 - chromadb.telemetry.product.posthog - ERROR - Failed to send telemetry event ClientStartEvent: capture() takes 1 positional argument but 3 were given
+2025-11-19 02:16:29,576 - chromadb.telemetry.product.posthog - ERROR - Failed to send telemetry event ClientCreateCollectionEvent: capture() takes 1 positional argument but 3 were given
+2025-11-19 02:16:29,576 - bizgenie - INFO - VectorStore initialized successfully
+2025-11-19 02:16:32,122 - bizgenie - INFO - Configuration loaded successfully
+2025-11-19 02:16:32,334 - bizgenie - INFO - DocumentProcessor initialized
+2025-11-19 02:16:32,335 - bizgenie - INFO - Initializing ChromaDB at /app/chroma_db
+2025-11-19 02:16:32,486 - chromadb.telemetry.product.posthog - ERROR - Failed to send telemetry event ClientStartEvent: capture() takes 1 positional argument but 3 were given
+2025-11-19 02:16:32,487 - chromadb.telemetry.product.posthog - ERROR - Failed to send telemetry event ClientCreateCollectionEvent: capture() takes 1 positional argument but 3 were given
+2025-11-19 02:16:32,487 - bizgenie - INFO - VectorStore initialized successfully
+2025-11-19 02:16:36,601 - bizgenie - INFO - Configuration loaded successfully
+2025-11-19 02:16:36,812 - bizgenie - INFO - DocumentProcessor initialized
+2025-11-19 02:16:36,812 - bizgenie - INFO - Initializing ChromaDB at /app/chroma_db
+2025-11-19 02:16:36,965 - chromadb.telemetry.product.posthog - ERROR - Failed to send telemetry event ClientStartEvent: capture() takes 1 positional argument but 3 were given
+2025-11-19 02:16:36,966 - chromadb.telemetry.product.posthog - ERROR - Failed to send telemetry event ClientCreateCollectionEvent: capture() takes 1 positional argument but 3 were given
+2025-11-19 02:16:36,966 - bizgenie - INFO - VectorStore initialized successfully
+2025-11-19 02:16:44,287 - bizgenie - INFO - Configuration loaded successfully
+2025-11-19 02:16:44,496 - bizgenie - INFO - DocumentProcessor initialized
+2025-11-19 02:16:44,496 - bizgenie - INFO - Initializing ChromaDB at /app/chroma_db
+2025-11-19 02:16:44,646 - chromadb.telemetry.product.posthog - ERROR - Failed to send telemetry event ClientStartEvent: capture() takes 1 positional argument but 3 were given
+2025-11-19 02:16:44,647 - chromadb.telemetry.product.posthog - ERROR - Failed to send telemetry event ClientCreateCollectionEvent: capture() takes 1 positional argument but 3 were given
+2025-11-19 02:16:44,647 - bizgenie - INFO - VectorStore initialized successfully
+2025-11-19 02:16:58,402 - bizgenie - INFO - Configuration loaded successfully
+2025-11-19 02:16:58,651 - bizgenie - INFO - DocumentProcessor initialized
+2025-11-19 02:16:58,651 - bizgenie - INFO - Initializing ChromaDB at /app/chroma_db
+2025-11-19 02:16:58,887 - chromadb.telemetry.product.posthog - ERROR - Failed to send telemetry event ClientStartEvent: capture() takes 1 positional argument but 3 were given
+2025-11-19 02:16:58,888 - chromadb.telemetry.product.posthog - ERROR - Failed to send telemetry event ClientCreateCollectionEvent: capture() takes 1 positional argument but 3 were given
+2025-11-19 02:16:58,888 - bizgenie - INFO - VectorStore initialized successfully
+2025-11-19 02:17:25,593 - bizgenie - INFO - Configuration loaded successfully
+2025-11-19 02:17:25,803 - bizgenie - INFO - DocumentProcessor initialized
+2025-11-19 02:17:25,803 - bizgenie - INFO - Initializing ChromaDB at /app/chroma_db
+2025-11-19 02:17:25,955 - chromadb.telemetry.product.posthog - ERROR - Failed to send telemetry event ClientStartEvent: capture() takes 1 positional argument but 3 were given
+2025-11-19 02:17:25,957 - chromadb.telemetry.product.posthog - ERROR - Failed to send telemetry event ClientCreateCollectionEvent: capture() takes 1 positional argument but 3 were given
+2025-11-19 02:17:25,957 - bizgenie - INFO - VectorStore initialized successfully
+2025-11-19 02:17:31,134 - bizgenie - INFO - Configuration loaded successfully
+2025-11-19 02:17:31,469 - bizgenie - INFO - DocumentProcessor initialized
+2025-11-19 02:17:31,470 - bizgenie - INFO - Initializing ChromaDB at /app/chroma_db
+2025-11-19 02:17:31,675 - chromadb.telemetry.product.posthog - ERROR - Failed to send telemetry event ClientStartEvent: capture() takes 1 positional argument but 3 were given
+2025-11-19 02:17:31,676 - chromadb.telemetry.product.posthog - ERROR - Failed to send telemetry event ClientCreateCollectionEvent: capture() takes 1 positional argument but 3 were given
+2025-11-19 02:17:31,676 - bizgenie - INFO - VectorStore initialized successfully
+2025-11-19 02:17:31,892 - bizgenie - INFO - Initializing ChromaDB at /app/chroma_db
+2025-11-19 02:17:31,893 - chromadb.telemetry.product.posthog - ERROR - Failed to send telemetry event ClientStartEvent: capture() takes 1 positional argument but 3 were given
+2025-11-19 02:17:31,894 - chromadb.telemetry.product.posthog - ERROR - Failed to send telemetry event ClientCreateCollectionEvent: capture() takes 1 positional argument but 3 were given
+2025-11-19 02:17:31,894 - bizgenie - INFO - VectorStore initialized successfully
+2025-11-19 02:17:31,894 - bizgenie - INFO - Initializing LLM Service with Claude
+2025-11-19 02:17:31,912 - bizgenie - INFO - LLM Service initialized with model: claude-sonnet-4-5-20250929
+2025-11-19 02:17:31,912 - bizgenie - INFO - Initializing LLM Evaluator
+2025-11-19 02:17:31,917 - bizgenie - INFO - LLM Evaluator initialized
+2025-11-19 02:17:31,921 - bizgenie - INFO - Initializing ChromaDB at /app/chroma_db
+2025-11-19 02:17:31,922 - chromadb.telemetry.product.posthog - ERROR - Failed to send telemetry event ClientStartEvent: capture() takes 1 positional argument but 3 were given
+2025-11-19 02:17:31,923 - chromadb.telemetry.product.posthog - ERROR - Failed to send telemetry event ClientCreateCollectionEvent: capture() takes 1 positional argument but 3 were given
+2025-11-19 02:17:31,923 - bizgenie - INFO - VectorStore initialized successfully
+2025-11-19 02:17:31,923 - bizgenie - INFO - Initializing LLM Service with Claude
+2025-11-19 02:17:31,928 - bizgenie - INFO - LLM Service initialized with model: claude-sonnet-4-5-20250929
+2025-11-19 02:17:31,929 - bizgenie - INFO - ==================================================
+2025-11-19 02:17:31,929 - bizgenie - INFO - BizGenie AI Chatbot Starting Up
+2025-11-19 02:17:31,929 - bizgenie - INFO - ==================================================
+2025-11-19 02:17:31,929 - bizgenie - INFO - Initializing services...
+2025-11-19 02:17:57,418 - bizgenie - INFO - Received document upload request: vireshduvvuri_backend-engineer_2025-11-11-2025-11-11.pdf
+2025-11-19 02:17:57,419 - bizgenie - INFO - File saved to /app/uploads/vireshduvvuri_backend-engineer_2025-11-11-2025-11-11.pdf
+2025-11-19 02:17:57,419 - bizgenie - INFO - Processing document /app/uploads/vireshduvvuri_backend-engineer_2025-11-11-2025-11-11.pdf with ID 79722ea2-d6f0-4133-897f-54820e705efd
+2025-11-19 02:17:57,419 - bizgenie - INFO - Extracting text from /app/uploads/vireshduvvuri_backend-engineer_2025-11-11-2025-11-11.pdf (format: .pdf)
+2025-11-19 02:17:57,502 - bizgenie - INFO - Extracted 6366 characters from document
+2025-11-19 02:17:57,502 - bizgenie - INFO - Starting semantic chunking for document 79722ea2-d6f0-4133-897f-54820e705efd
+2025-11-19 02:17:57,503 - bizgenie - INFO - Created 2 chunks for document 79722ea2-d6f0-4133-897f-54820e705efd
+2025-11-19 02:17:57,503 - bizgenie - INFO - Document processing complete: 2 chunks created
+2025-11-19 02:17:57,503 - bizgenie - INFO - Adding 2 chunks to vector store
+2025-11-19 02:18:01,574 - chromadb.telemetry.product.posthog - ERROR - Failed to send telemetry event CollectionAddEvent: capture() takes 1 positional argument but 3 were given
+2025-11-19 02:18:01,574 - bizgenie - INFO - Successfully added 2 chunks to vector store
+2025-11-19 02:18:01,575 - bizgenie - INFO - Document 79722ea2-d6f0-4133-897f-54820e705efd processed successfully: 2 chunks
+2025-11-19 02:18:18,061 - bizgenie - INFO - [224c2739-ec86-4ec4-b621-c9270d201eab] Received query: 'what is this document about, what are some of its key hilghts '
+2025-11-19 02:18:18,061 - bizgenie - INFO - [224c2739-ec86-4ec4-b621-c9270d201eab] Step 1: Retrieving relevant chunks from vector database
+2025-11-19 02:18:18,061 - bizgenie - INFO - Querying vector store: 'what is this document about, what are some of its key hilghts ...' (top 5 results)
+2025-11-19 02:18:18,079 - chromadb.telemetry.product.posthog - ERROR - Failed to send telemetry event CollectionQueryEvent: capture() takes 1 positional argument but 3 were given
+2025-11-19 02:18:18,079 - bizgenie - INFO - Retrieved 5 chunks from vector store in 0.018s
+2025-11-19 02:18:18,079 - bizgenie - INFO - Average relevance score: 0.096
+2025-11-19 02:18:18,079 - bizgenie - INFO - [224c2739-ec86-4ec4-b621-c9270d201eab] Retrieved 5 relevant chunks
+2025-11-19 02:18:18,079 - bizgenie - INFO - [224c2739-ec86-4ec4-b621-c9270d201eab] Step 2.1: Generating answer (attempt 1/2)
+2025-11-19 02:18:18,079 - bizgenie - INFO - Generating answer for query: 'what is this document about, what are some of its key hilghts ...'
+2025-11-19 02:18:18,079 - bizgenie - INFO - Using 5 retrieved chunks as context
+2025-11-19 02:18:34,733 - httpx - INFO - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-11-19 02:18:34,766 - bizgenie - INFO - Generated answer in 16.69s - 1530 characters, ~2300 input tokens, ~363 output tokens
+2025-11-19 02:18:34,766 - bizgenie - INFO - [224c2739-ec86-4ec4-b621-c9270d201eab] Initial answer generated: 1530 characters
+2025-11-19 02:18:34,766 - bizgenie - INFO - [224c2739-ec86-4ec4-b621-c9270d201eab] Step 3.1: Evaluating answer quality
+2025-11-19 02:18:34,766 - bizgenie - INFO - Evaluating answer for query: 'what is this document about, what are some of its key hilghts ...'
+2025-11-19 02:18:47,575 - httpx - INFO - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-11-19 02:18:47,576 - bizgenie - INFO - Evaluation complete in 12.81s - Score: 0.45, Passed: False, ~1332 input tokens, ~383 output tokens
+2025-11-19 02:18:47,576 - bizgenie - INFO - [224c2739-ec86-4ec4-b621-c9270d201eab] Attempt 1 - Score: 0.45, Passed: False, Reasoning: The answer correctly identifies the document as Viresh Duvvuri's resume and provides a clear structu...
+2025-11-19 02:18:47,576 - bizgenie - INFO - [224c2739-ec86-4ec4-b621-c9270d201eab] Step 2.2: Generating answer (attempt 2/2)
+2025-11-19 02:18:47,576 - bizgenie - INFO - [224c2739-ec86-4ec4-b621-c9270d201eab] Waiting 3.0s before retry attempt 2...
+2025-11-19 02:18:50,576 - bizgenie - INFO - [224c2739-ec86-4ec4-b621-c9270d201eab] Regenerating based on feedback from attempt 1
+2025-11-19 02:18:50,576 - bizgenie - INFO - Regenerating answer based on feedback for query: 'what is this document about, what are some of its key hilghts ...'
+2025-11-19 02:18:58,381 - httpx - INFO - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-11-19 02:18:58,382 - bizgenie - INFO - Regenerated answer in 7.81s - 1335 characters, ~3007 input tokens, ~331 output tokens
+2025-11-19 02:18:58,383 - bizgenie - INFO - [224c2739-ec86-4ec4-b621-c9270d201eab] Regenerated answer: 1335 characters
+2025-11-19 02:18:58,383 - bizgenie - INFO - [224c2739-ec86-4ec4-b621-c9270d201eab] Step 3.2: Evaluating answer quality
+2025-11-19 02:18:58,383 - bizgenie - INFO - Evaluating answer for query: 'what is this document about, what are some of its key hilghts ...'
+2025-11-19 02:19:12,133 - httpx - INFO - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-11-19 02:19:12,134 - bizgenie - INFO - Evaluation complete in 13.75s - Score: 0.95, Passed: True, ~1300 input tokens, ~349 output tokens
+2025-11-19 02:19:12,135 - bizgenie - INFO - [224c2739-ec86-4ec4-b621-c9270d201eab] Attempt 2 - Score: 0.95, Passed: True, Reasoning: This answer excellently addresses the user's query about what the document is and its key highlights...
+2025-11-19 02:19:12,135 - bizgenie - INFO - [224c2739-ec86-4ec4-b621-c9270d201eab] Improvement detected: 0.45 -> 0.95
+2025-11-19 02:19:12,135 - bizgenie - INFO - [224c2739-ec86-4ec4-b621-c9270d201eab] Answer passed evaluation on attempt 2, stopping refinement
+2025-11-19 02:19:12,135 - bizgenie - INFO - [224c2739-ec86-4ec4-b621-c9270d201eab] Query processed successfully - Attempts: 2, Final Score: 0.95, Improved: True
+2025-11-19 02:21:34,458 - bizgenie - INFO - [0afeeafd-a7cb-4c39-b577-df49451dc36f] Received query: 'what do u think about these key hilights '
+2025-11-19 02:21:34,458 - bizgenie - INFO - [0afeeafd-a7cb-4c39-b577-df49451dc36f] Step 1: Retrieving relevant chunks from vector database
+2025-11-19 02:21:34,458 - bizgenie - INFO - Querying vector store: 'what do u think about these key hilights ...' (top 5 results)
+2025-11-19 02:21:34,478 - bizgenie - INFO - Retrieved 5 chunks from vector store in 0.019s
+2025-11-19 02:21:34,478 - bizgenie - INFO - Average relevance score: 0.025
+2025-11-19 02:21:34,478 - bizgenie - INFO - [0afeeafd-a7cb-4c39-b577-df49451dc36f] Retrieved 5 relevant chunks
+2025-11-19 02:21:34,478 - bizgenie - INFO - [0afeeafd-a7cb-4c39-b577-df49451dc36f] Using 2 messages from conversation history
+2025-11-19 02:21:34,478 - bizgenie - INFO - [0afeeafd-a7cb-4c39-b577-df49451dc36f] Step 2.1: Generating answer (attempt 1/2)
+2025-11-19 02:21:34,478 - bizgenie - INFO - Generating answer for query: 'what do u think about these key hilights ...'
+2025-11-19 02:21:34,478 - bizgenie - INFO - Using 5 retrieved chunks as context
+2025-11-19 02:21:34,478 - bizgenie - INFO - Using conversation history with 2 previous messages
+2025-11-19 02:21:45,636 - httpx - INFO - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-11-19 02:21:45,637 - bizgenie - INFO - Generated answer in 11.16s - 1594 characters, ~1316 input tokens, ~374 output tokens
+2025-11-19 02:21:45,637 - bizgenie - INFO - [0afeeafd-a7cb-4c39-b577-df49451dc36f] Initial answer generated: 1594 characters
+2025-11-19 02:21:45,637 - bizgenie - INFO - [0afeeafd-a7cb-4c39-b577-df49451dc36f] Step 3.1: Evaluating answer quality
+2025-11-19 02:21:45,637 - bizgenie - INFO - Evaluating answer for query: 'what do u think about these key hilights ...'
+2025-11-19 02:21:57,222 - httpx - INFO - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-11-19 02:21:57,223 - bizgenie - INFO - Evaluation complete in 11.59s - Score: 0.85, Passed: True, ~1341 input tokens, ~369 output tokens
+2025-11-19 02:21:57,223 - bizgenie - INFO - [0afeeafd-a7cb-4c39-b577-df49451dc36f] Attempt 1 - Score: 0.85, Passed: True, Reasoning: The answer effectively addresses the user's request for feedback on 'key highlights' (which appear t...
+2025-11-19 02:21:57,223 - bizgenie - INFO - [0afeeafd-a7cb-4c39-b577-df49451dc36f] Answer passed evaluation on attempt 1, stopping refinement
+2025-11-19 02:21:57,223 - bizgenie - INFO - [0afeeafd-a7cb-4c39-b577-df49451dc36f] Query processed successfully - Attempts: 1, Final Score: 0.85, Improved: False
+2025-11-19 02:23:47,153 - bizgenie - INFO - [2b41c6d7-22ea-4159-8c31-1e2d82f600c6] Received query: 'you think viresh can apply to senior devops role with this resume? '
+2025-11-19 02:23:47,153 - bizgenie - INFO - [2b41c6d7-22ea-4159-8c31-1e2d82f600c6] Step 1: Retrieving relevant chunks from vector database
+2025-11-19 02:23:47,153 - bizgenie - INFO - Querying vector store: 'you think viresh can apply to senior devops role with this resume? ...' (top 5 results)
+2025-11-19 02:23:47,171 - bizgenie - INFO - Retrieved 5 chunks from vector store in 0.018s
+2025-11-19 02:23:47,171 - bizgenie - INFO - Average relevance score: 0.351
+2025-11-19 02:23:47,171 - bizgenie - INFO - [2b41c6d7-22ea-4159-8c31-1e2d82f600c6] Retrieved 5 relevant chunks
+2025-11-19 02:23:47,171 - bizgenie - INFO - [2b41c6d7-22ea-4159-8c31-1e2d82f600c6] Using 4 messages from conversation history
+2025-11-19 02:23:47,171 - bizgenie - INFO - [2b41c6d7-22ea-4159-8c31-1e2d82f600c6] Step 2.1: Generating answer (attempt 1/2)
+2025-11-19 02:23:47,171 - bizgenie - INFO - Generating answer for query: 'you think viresh can apply to senior devops role with this resume? ...'
+2025-11-19 02:23:47,171 - bizgenie - INFO - Using 5 retrieved chunks as context
+2025-11-19 02:23:47,171 - bizgenie - INFO - Using conversation history with 4 previous messages
+2025-11-19 02:24:01,173 - httpx - INFO - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-11-19 02:24:01,174 - bizgenie - INFO - Generated answer in 14.00s - 1709 characters, ~5364 input tokens, ~419 output tokens
+2025-11-19 02:24:01,175 - bizgenie - INFO - [2b41c6d7-22ea-4159-8c31-1e2d82f600c6] Initial answer generated: 1709 characters
+2025-11-19 02:24:01,175 - bizgenie - INFO - [2b41c6d7-22ea-4159-8c31-1e2d82f600c6] Step 3.1: Evaluating answer quality
+2025-11-19 02:24:01,175 - bizgenie - INFO - Evaluating answer for query: 'you think viresh can apply to senior devops role with this resume? ...'
+2025-11-19 02:24:15,584 - httpx - INFO - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-11-19 02:24:15,585 - bizgenie - INFO - Evaluation complete in 14.41s - Score: 0.45, Passed: False, ~1396 input tokens, ~483 output tokens
+2025-11-19 02:24:15,585 - bizgenie - INFO - [2b41c6d7-22ea-4159-8c31-1e2d82f600c6] Attempt 1 - Score: 0.45, Passed: False, Reasoning: The answer attempts to provide a comprehensive evaluation of Viresh's suitability for a Senior DevOp...
+2025-11-19 02:24:15,585 - bizgenie - INFO - [2b41c6d7-22ea-4159-8c31-1e2d82f600c6] Step 2.2: Generating answer (attempt 2/2)
+2025-11-19 02:24:15,585 - bizgenie - INFO - [2b41c6d7-22ea-4159-8c31-1e2d82f600c6] Waiting 3.0s before retry attempt 2...
+2025-11-19 02:24:18,586 - bizgenie - INFO - [2b41c6d7-22ea-4159-8c31-1e2d82f600c6] Regenerating based on feedback from attempt 1
+2025-11-19 02:24:18,586 - bizgenie - INFO - Regenerating answer based on feedback for query: 'you think viresh can apply to senior devops role with this resume? ...'
+2025-11-19 02:24:30,127 - httpx - INFO - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-11-19 02:24:30,128 - bizgenie - INFO - Regenerated answer in 11.54s - 1645 characters, ~5482 input tokens, ~356 output tokens
+2025-11-19 02:24:30,128 - bizgenie - INFO - [2b41c6d7-22ea-4159-8c31-1e2d82f600c6] Regenerated answer: 1645 characters
+2025-11-19 02:24:30,128 - bizgenie - INFO - [2b41c6d7-22ea-4159-8c31-1e2d82f600c6] Step 3.2: Evaluating answer quality
+2025-11-19 02:24:30,128 - bizgenie - INFO - Evaluating answer for query: 'you think viresh can apply to senior devops role with this resume? ...'
+2025-11-19 02:24:41,872 - httpx - INFO - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-11-19 02:24:41,873 - bizgenie - INFO - Evaluation complete in 11.74s - Score: 0.85, Passed: True, ~1333 input tokens, ~413 output tokens
+2025-11-19 02:24:41,873 - bizgenie - INFO - [2b41c6d7-22ea-4159-8c31-1e2d82f600c6] Attempt 2 - Score: 0.85, Passed: True, Reasoning: The answer demonstrates high quality across multiple dimensions. **Relevance**: It directly addresse...
+2025-11-19 02:24:41,873 - bizgenie - INFO - [2b41c6d7-22ea-4159-8c31-1e2d82f600c6] Improvement detected: 0.45 -> 0.85
+2025-11-19 02:24:41,873 - bizgenie - INFO - [2b41c6d7-22ea-4159-8c31-1e2d82f600c6] Answer passed evaluation on attempt 2, stopping refinement
+2025-11-19 02:24:41,873 - bizgenie - INFO - [2b41c6d7-22ea-4159-8c31-1e2d82f600c6] Query processed successfully - Attempts: 2, Final Score: 0.85, Improved: True
+2025-11-19 02:26:03,249 - bizgenie - INFO - [0ebad213-206e-4302-92b8-636db00b9a58] Received query: ' can u review viresh's resume and tell me if he can become a devops developer '
+2025-11-19 02:26:03,249 - bizgenie - INFO - [0ebad213-206e-4302-92b8-636db00b9a58] Step 1: Retrieving relevant chunks from vector database
+2025-11-19 02:26:03,249 - bizgenie - INFO - Querying vector store: ' can u review viresh's resume and tell me if he can become a devops developer ...' (top 5 results)
+2025-11-19 02:26:03,277 - bizgenie - INFO - Retrieved 5 chunks from vector store in 0.028s
+2025-11-19 02:26:03,277 - bizgenie - INFO - Average relevance score: 0.337
+2025-11-19 02:26:03,277 - bizgenie - INFO - [0ebad213-206e-4302-92b8-636db00b9a58] Retrieved 5 relevant chunks
+2025-11-19 02:26:03,277 - bizgenie - INFO - [0ebad213-206e-4302-92b8-636db00b9a58] Using 6 messages from conversation history
+2025-11-19 02:26:03,277 - bizgenie - INFO - [0ebad213-206e-4302-92b8-636db00b9a58] Step 2.1: Generating answer (attempt 1/2)
+2025-11-19 02:26:03,278 - bizgenie - INFO - Generating answer for query: ' can u review viresh's resume and tell me if he can become a devops developer ...'
+2025-11-19 02:26:03,278 - bizgenie - INFO - Using 5 retrieved chunks as context
+2025-11-19 02:26:03,278 - bizgenie - INFO - Using conversation history with 6 previous messages
+2025-11-19 02:26:16,656 - httpx - INFO - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 529 "
+2025-11-19 02:26:16,657 - anthropic._base_client - INFO - Retrying request to /v1/messages in 0.492551 seconds
+2025-11-19 02:26:37,158 - httpx - INFO - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-11-19 02:26:37,159 - bizgenie - INFO - Generated answer in 33.88s - 2340 characters, ~8565 input tokens, ~603 output tokens
+2025-11-19 02:26:37,166 - bizgenie - INFO - [0ebad213-206e-4302-92b8-636db00b9a58] Initial answer generated: 2340 characters
+2025-11-19 02:26:37,166 - bizgenie - INFO - [0ebad213-206e-4302-92b8-636db00b9a58] Step 3.1: Evaluating answer quality
+2025-11-19 02:26:37,166 - bizgenie - INFO - Evaluating answer for query: ' can u review viresh's resume and tell me if he can become a devops developer ...'
+2025-11-19 02:26:56,894 - httpx - INFO - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-11-19 02:26:56,896 - bizgenie - INFO - Evaluation complete in 19.73s - Score: 0.45, Passed: False, ~1580 input tokens, ~551 output tokens
+2025-11-19 02:26:56,896 - bizgenie - INFO - [0ebad213-206e-4302-92b8-636db00b9a58] Attempt 1 - Score: 0.45, Passed: False, Reasoning: The answer attempts to provide a comprehensive assessment but has significant problems with factual ...
+2025-11-19 02:26:56,896 - bizgenie - INFO - [0ebad213-206e-4302-92b8-636db00b9a58] Step 2.2: Generating answer (attempt 2/2)
+2025-11-19 02:26:56,896 - bizgenie - INFO - [0ebad213-206e-4302-92b8-636db00b9a58] Waiting 3.0s before retry attempt 2...
+2025-11-19 02:26:59,897 - bizgenie - INFO - [0ebad213-206e-4302-92b8-636db00b9a58] Regenerating based on feedback from attempt 1
+2025-11-19 02:26:59,897 - bizgenie - INFO - Regenerating answer based on feedback for query: ' can u review viresh's resume and tell me if he can become a devops developer ...'
+2025-11-19 02:27:15,325 - httpx - INFO - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-11-19 02:27:15,326 - bizgenie - INFO - Regenerated answer in 15.43s - 2258 characters, ~8548 input tokens, ~523 output tokens
+2025-11-19 02:27:15,326 - bizgenie - INFO - [0ebad213-206e-4302-92b8-636db00b9a58] Regenerated answer: 2258 characters
+2025-11-19 02:27:15,326 - bizgenie - INFO - [0ebad213-206e-4302-92b8-636db00b9a58] Step 3.2: Evaluating answer quality
+2025-11-19 02:27:15,326 - bizgenie - INFO - Evaluating answer for query: ' can u review viresh's resume and tell me if he can become a devops developer ...'
+2025-11-19 02:27:19,068 - httpx - INFO - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 529 "
+2025-11-19 02:27:19,069 - anthropic._base_client - INFO - Retrying request to /v1/messages in 0.446458 seconds
+2025-11-19 02:27:24,250 - httpx - INFO - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 529 "
+2025-11-19 02:27:24,250 - anthropic._base_client - INFO - Retrying request to /v1/messages in 0.851672 seconds
+2025-11-19 02:27:42,161 - httpx - INFO - HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2025-11-19 02:27:42,165 - bizgenie - INFO - Evaluation complete in 26.84s - Score: 0.45, Passed: False, ~1500 input tokens, ~388 output tokens
+2025-11-19 02:27:42,165 - bizgenie - INFO - [0ebad213-206e-4302-92b8-636db00b9a58] Attempt 2 - Score: 0.45, Passed: False, Reasoning: The answer attempts to be comprehensive and well-structured, but has a critical flaw: it fabricates ...
+2025-11-19 02:27:42,165 - bizgenie - INFO - [0ebad213-206e-4302-92b8-636db00b9a58] Reached max retries (2), using best answer
+2025-11-19 02:27:42,165 - bizgenie - INFO - [0ebad213-206e-4302-92b8-636db00b9a58] Query processed successfully - Attempts: 2, Final Score: 0.45, Improved: False
